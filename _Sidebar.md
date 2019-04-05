@@ -47,11 +47,6 @@
 
 [List of powers](./powers-en_US)
 
-## References
-
-* [Potion Effects](./Potion-Effects)
-* Particles
-
 ## Tutorial
 
 * [Basic Item Creation](Tutorials)
