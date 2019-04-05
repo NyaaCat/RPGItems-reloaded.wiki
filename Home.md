@@ -1,10 +1,12 @@
 Welcome to RPGItems Wiki.
 
-Current stable version - 3.5 for 1.11/1.12
-
-Version 3.6 for 1.13 is on its way but still considered as unstable. Starting from this version you need NyaaCore, LangUtils and Vault to work.
+Current mainline version - 3.7 for 1.13.2
 
 ***
+
+## RPGItem v3.7 for 1.13.2
+
+RPGItem v3.7 contains lots of new features, new powers and new properties. This version contains a fundamental change on item NBT format in preparation for more new feature but may break your shop trade. Please re-add them if you found your trade are invalided.
 
 ## RPGItem v3.6 for 1.13.2
 
