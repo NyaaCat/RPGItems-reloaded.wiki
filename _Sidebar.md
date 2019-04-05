@@ -14,11 +14,6 @@
 
 [技能列表](./powers-zh_CN)
 
-## 参考
-
-* [药水效果](./药水效果列表)
-* 粒子效果
-
 ## 教程
 
 * [入门教程](入门教程)
@@ -61,7 +56,7 @@
 
 * [Basic Item Creation](Tutorials)
 
-## Advanced Usage
+## Concepts
 
 * [Trigger](./Trigger)
 * [Condition](./Condition)
