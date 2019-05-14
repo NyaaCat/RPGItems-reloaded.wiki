@@ -94,4 +94,15 @@ In most cases, the plugin works out-of-the-box and all configuration about items
 
     Whether to publish gist by default.
 
-    
+ 
+* command
+
+  * list
+
+    * power_per_page
+
+      How many powers to show in `/rpgitem listpower` 
+
+    * item_per_page
+
+      How many items to show in `/rpgitem list` 
