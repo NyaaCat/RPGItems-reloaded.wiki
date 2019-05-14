@@ -16,7 +16,7 @@ With mouse hover onto item name (the later name `Ezio's hidden blade`), an item 
 
 Each page will list `command.list.item_per_page` items. See [Configuration](./Configuration) for detail.
 
-`/rpgitem list` simply list all items, `/rpgitem list 3` will list items in page 3.
+`/rpgitem list` simply list all RPGItems, `/rpgitem list 3` will list items in page 3.
 
 ## `/rpgitem listpower <page> <n:name>`
 
@@ -42,11 +42,11 @@ Toggle WorldGuard force refresh. See [Configuration `support.world_guard.force_r
 
 ## `/rpgitem wgignore [item]`
 
-Toggle WorldGuard ignore status for an item. 
+Toggle WorldGuard ignore status for a RPGItem . 
 
 ## `/rpgitem create [name]`
 
-Create a new item named [name]
+Create a new RPGItem named [name]
 
 ## `/rpgitem giveperms`
 
@@ -54,22 +54,37 @@ Toggle permission requirement for item giving. See [Configuration `general.give_
 
 ## `/rpgitem give [item] <player> <count>`
 
-Give an item to yourself or a player.
+Give an itemstack of RPGItem to yourself or a player.
 
 When executing this command from console, the player name is required.
 
 ## `/rpgitem remove [item]`
 
-Remove an item.
+Remove a RPGItem.
 
 ## `/rpgitem display [item] [display name]`
 
-Set display name for an item.
+Set display name for a RPGItem.
 
 ## `/rpgitem damage [item] [damage] <max-damage>`
 
-Set damage for an item. It can be either a value or a range.
+Set damage for a RPGItem. It can be either a value or a range.
 
 ## `/rpgitem armour [item] [armour]`
 
-Set armour for an item.
+Set armour for a RPGItem.
+
+## `/rpgitem item [item] [material]`
+
+Set item material for a RPGItem.
+
+## `/rpgitem print [item]`
+
+Print informations about this RPGItem.
+
+## `/rpgitem enchantment [item] clone|clear`
+
+Clone enchantments from enchanted book or another itemstack in mainhand to the RPGItem.
+
+Use `/rpgitem enchantment [item]` to inspect current enchantment on item.
+
