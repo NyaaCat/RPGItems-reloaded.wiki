@@ -47,3 +47,29 @@ Toggle WorldGuard ignore status for an item.
 ## `/rpgitem create [name]`
 
 Create a new item named [name]
+
+## `/rpgitem giveperms`
+
+Toggle permission requirement for item giving. See [Configuration `general.give_perms`](./Configuration) for detail.
+
+## `/rpgitem give [item] <player> <count>`
+
+Give an item to yourself or a player.
+
+When executing this command from console, the player name is required.
+
+## `/rpgitem remove [item]`
+
+Remove an item.
+
+## `/rpgitem display [item] [display name]`
+
+Set display name for an item.
+
+## `/rpgitem damage [item] [damage] <max-damage>`
+
+Set damage for an item. It can be either a value or a range.
+
+## `/rpgitem armour [item] [armour]`
+
+Set armour for an item.
