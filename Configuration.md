@@ -30,7 +30,11 @@ In most cases, the plugin works out-of-the-box and all configuration about items
 
     * enchant_mode
 
-      The default enchant mode of item.
+      The default enchant mode of item. Default to DISALLOW.
+      
+      * DISALLOW: Disallow enchant on item.
+      * PERMISSION: Requires rpgitem.enchant.[item_name] permission to enchant
+      * ALLOW: Allow enchant on item.
 
 * support
 
@@ -61,6 +65,10 @@ In most cases, the plugin works out-of-the-box and all configuration about items
   * pid_compat
 
     **Do not edit it.** Whether to preserve 3.5 item id in 3.6. Not used in 3.7 or later.
+
+  * item_compat
+
+    Whether to try to parse 3.5-3.6 itemstack (e.g. item identified by color code in lore) in 3.7 or later.
 
   * give_perms
 
