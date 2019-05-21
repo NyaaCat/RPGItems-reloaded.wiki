@@ -129,6 +129,7 @@ Available options:
 * `[item id]` - Set to an item as material.
 * `[item id] hex [string]` - Set to item material with specified color.
 * `[item id] [damage value]` - Set to item material with specified damage value.
+* `[item id] [color string]` - When item is leather (can be dyed) the `color string` can be supplied in decimal format. E.g., if you want color `#d9333f`, which is `14234431` in decimal, you should use `/rpgitem myhelmet item leather_helmet 14234431`.
 
 #### `/rpgitem [ITEM] [additemflag|removeitemflag] [flag]`
 
