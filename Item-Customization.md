@@ -84,7 +84,11 @@ Show the item durability information.
 
 #### `/rpgitem [ITEM] description add [text]`
 
-Add `text` to item description/lore. Formatting codes are supported with `&` symbol.
+Add `text` to item description/lore. Formatting codes are supported with `&` symbol. You need to use backquotes \` to quote your text with spaces. **This applies to all strings passed to RPGItems argument.**
+
+```
+/rpgitem mysword description add `This is my sword.`
+```
 
 #### `/rpgitem [ITEM] description set [line|int[0~]] [text]`
 
