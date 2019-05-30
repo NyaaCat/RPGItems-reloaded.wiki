@@ -99,7 +99,7 @@ Remove item description of specified line. Line number starts from 0.
 Set item name to `value`. Formatting code supported with `&` symbol.
 
 ```
-/rpgitem test_item display &bHidden Blade
+/rpgitem test_item display `&bHidden Blade`
 ```
 
 #### `/rpgitem [ITEM] drop [EntityType]` | `/rpgitem [ITEM] [EntityType] [chance]`
