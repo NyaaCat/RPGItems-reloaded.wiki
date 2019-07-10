@@ -1,10 +1,10 @@
-# Installation of RPGItems v3.6+
+# Installation of RPGItems v3.7
 
 1. Install Vault, [LangUtils](https://github.com/NyaaCat/LanguageUtils/releases) and [NyaaCore](https://github.com/NyaaCat/NyaaCore/releases)
-2. Install RPGItems v3.6+ from release page
+2. Install RPGItems v3.7 from release page
 3. [Optional] Install Protocollib and rpgitems-ext-nyaacat for some additional powers
 
-# Upgrade to RPGItems v3.6+ from v3.5
+# Upgrade to RPGItems v3.6/3.7 from v3.5
 
 See [RPGItems 3.6 for 1.13.2 Upgrade Guide](https://github.com/NyaaCat/RPGItems-reloaded/wiki/RPGItems-3.6-for-1.13.2-Upgrade-Guide)
 
