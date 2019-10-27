@@ -1,8 +1,12 @@
 Welcome to RPGItems Wiki.
 
-Current mainline version - 3.7 for 1.13.2
+Current mainline version - 3.8 for 1.14.4 *alpha*
 
 ***
+
+## RPGItem v3.8 for 1.14.4
+
+RPGItem v3.8 contains a fundamental code change allowing a new feature: Modifiers.
 
 ## RPGItem v3.7 for 1.13.2
 
