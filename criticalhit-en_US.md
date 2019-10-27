@@ -22,26 +22,12 @@ With a chance% to deal more damage. With a backstabChance% to deal more damage w
 
 ## Properties
 
-* chance
-
-  * Type: double
-  * Default: 20.0
-
-  Chance of triggering critical hit, in percentage
-
 * backstabChance
 
   * Type: double
   * Default: 20.0
 
   Chance of triggering backstab, in percentage
-
-* factor
-
-  * Type: double
-  * Default: 1.5
-
-  Factor of critical hit damage. E.g. deals (damage * factor) damage
 
 * backstabFactor
 
@@ -50,11 +36,32 @@ With a chance% to deal more damage. With a backstabChance% to deal more damage w
 
   Factor of backstab damage. E.g. deals (damage * backstabFactor) damage
 
+* chance
+
+  * Type: double
+  * Default: 20.0
+
+  Chance of triggering critical hit, in percentage
+
 * conditions
 
   * Type: Set&lt;String&gt;
 
   Conditions of this power.
+
+* factor
+
+  * Type: double
+  * Default: 1.5
+
+  Factor of critical hit damage. E.g. deals (damage * factor) damage
+
+* setBaseDamage
+
+  * Type: boolean
+  * Default: false
+
+  Whether to set event base damage to final damage to allow stacking of damage power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

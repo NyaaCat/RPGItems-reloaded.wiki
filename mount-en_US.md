@@ -22,17 +22,16 @@ Ride an entity
 
 ## Properties
 
-* maxTicks
+* conditions
 
-  * Type: int
-  * Default: 200
+  * Type: Set&lt;String&gt;
 
-  Maximum ticks riding
+  Conditions of this power.
 
 * cooldown
 
-  * Type: long
-  * Default: 20
+  * Type: int
+  * Default: 0
 
   Cooldown of the power, in ticks.
 
@@ -43,17 +42,18 @@ Ride an entity
 
   Maximum distance to ride
 
+* maxTicks
+
+  * Type: int
+  * Default: 200
+
+  Maximum ticks riding
+
 * selectors
 
   * Type: Set&lt;String&gt;
 
   Selectors for this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

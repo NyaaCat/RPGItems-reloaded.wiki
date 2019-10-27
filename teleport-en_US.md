@@ -10,7 +10,7 @@ Full Name: `rpgitems:teleport`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `PROJECTILE_HIT`, `RIGHT_CLICK`.  
-All available Trigger: `PROJECTILE_HIT`, `RIGHT_CLICK`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `PROJECTILE_HIT`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +22,19 @@ teleport you in the direction you're looking in or to the place where the projec
 <!-- endCustomDescription -->
 
 ## Properties
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -37,16 +50,9 @@ teleport you in the direction you're looking in or to the place where the projec
 
   Maximum distance
 
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
-
 * targetMode
 
-  * Type: PowerTeleport$TargetMode
+  * Type: Teleport$TargetMode
   * Default: DEFAULT
 
   Mode of finding teleport target
@@ -57,12 +63,6 @@ teleport you in the direction you're looking in or to the place where the projec
   * Default: PROJECTILE_HIT,RIGHT_CLICK
 
   Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

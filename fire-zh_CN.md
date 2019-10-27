@@ -30,13 +30,6 @@
 
   技能的耐久消耗量。
 
-* distance
-
-  * 类型：int
-  * 默认：15
-
-  最远有效距离
-
 * burnduration
 
   * 类型：int
@@ -44,19 +37,25 @@
 
   火焰持续时间
 
+* distance
+
+  * 类型：int
+  * 默认：15
+
+  最远有效距离
+
 * cooldown
 
-  * 类型：long
-  * 默认：20
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
 
-* triggers
+* conditions
 
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：RIGHT_CLICK
+  * 类型：Set&lt;String&gt;
 
-  技能的触发。
+  技能的条件。
 
 * selectors
 
@@ -64,11 +63,12 @@
 
   应用到本技能的选择器。
 
-* conditions
+* triggers
 
-  * 类型：Set&lt;String&gt;
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
 
-  技能的条件。
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

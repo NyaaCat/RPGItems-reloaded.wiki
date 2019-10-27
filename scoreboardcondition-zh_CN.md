@@ -22,6 +22,12 @@
 
 ## 属性
 
+* displayText
+
+  * 类型：String
+
+  技能的提示文字。
+
 * score
 
   * 类型：String
@@ -42,11 +48,11 @@
 
   条件失败时是否中止当前触发。
 
-* id
+* team
 
   * 类型：String
 
-  此条件/选择器的ID。
+  计分板队伍，`MUST_ON,!MUST_NOT_ON`
 
 * tag
 
@@ -54,11 +60,11 @@
 
   计分板标签，`MUST_HAVE,!MUST_NOT_HAVE`
 
-* team
+* id
 
   * 类型：String
 
-  计分板队伍，`MUST_ON,!MUST_NOT_ON`
+  此条件/选择器的ID。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

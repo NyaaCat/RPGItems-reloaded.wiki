@@ -22,19 +22,18 @@ Rescue player on low health or receiving high damage
 
 ## Properties
 
-* healthTrigger
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
 
   * Type: int
-  * Default: 4
+  * Default: 0
 
-  Health trigger of rescue
-
-* useBed
-
-  * Type: boolean
-  * Default: true
-
-  Whether use bed instead of home
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -50,18 +49,12 @@ Rescue player on low health or receiving high damage
 
   Damage trigger of rescue
 
-* cooldown
+* healthTrigger
 
-  * Type: long
-  * Default: 20
+  * Type: int
+  * Default: 4
 
-  Cooldown of the power, in ticks.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
+  Health trigger of rescue
 
 * inPlace
 
@@ -69,6 +62,13 @@ Rescue player on low health or receiving high damage
   * Default: false
 
   Whether rescue in place instead of teleport
+
+* useBed
+
+  * Type: boolean
+  * Default: true
+
+  Whether use bed instead of home
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

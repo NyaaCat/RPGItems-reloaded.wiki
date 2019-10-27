@@ -10,7 +10,7 @@ Full Name: `rpgitems:potionself`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `HIT`, `HIT_TAKEN`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,12 +23,32 @@ Apply effect to player when used
 
 ## Properties
 
-* duration
+* amplifier
 
   * Type: int
   * **Required**
 
-  Time of potion effect, in ticks
+  Amplifier of potion effect
+
+* clear
+
+  * Type: boolean
+  * Default: false
+
+  MISSING_LANG<message.power.no_description>
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * **Required**
+
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -37,26 +57,19 @@ Apply effect to player when used
 
   Durability cost of the power.
 
-* cooldown
-
-  * Type: long
-  * **Required**
-
-  Cooldown of the power, in ticks.
-
-* amplifier
+* duration
 
   * Type: int
   * **Required**
 
-  Amplifier of potion effect
+  Time of potion effect, in ticks
 
-* type
+* requireHurtByEntity
 
-  * Type: PotionEffectType
-  * Default: HEAL
+  * Type: boolean
+  * Default: true
 
-  Type of potion effect
+  Whether only run this power when hurt by entity.
 
 * triggers
 
@@ -65,11 +78,12 @@ Apply effect to player when used
 
   Triggers of this power.
 
-* conditions
+* type
 
-  * Type: Set&lt;String&gt;
+  * Type: PotionEffectType
+  * Default: HEAL
 
-  Conditions of this power.
+  Type of potion effect
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

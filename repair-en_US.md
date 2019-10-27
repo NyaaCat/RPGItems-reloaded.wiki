@@ -10,7 +10,7 @@ Full Name: `rpgitems:repair`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,12 +23,52 @@ Repair the item with some material
 
 ## Properties
 
+* abortOnFailure
+
+  * Type: boolean
+  * Default: false
+
+  Abort subsequence execution of powers when fail
+
+* abortOnSuccess
+
+  * Type: boolean
+  * Default: false
+
+  Abort subsequence execution of powers when success
+
+* allowBreak
+
+  * Type: boolean
+  * Default: true
+
+  Allow repairing with negative durability to breaking the item
+
 * amount
 
   * Type: int
   * Default: 1
 
   Amount of material required
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
+* customMessage
+
+  * Type: String
+
+  Custom message when not enought material
 
 * display
 
@@ -44,33 +84,12 @@ Repair the item with some material
 
   Durability to be repaired
 
-* triggers
-
-  * Type: Set&lt;Trigger&gt;
-  * Default: RIGHT_CLICK
-
-  Triggers of this power.
-
-* mode
-
-  * Type: PowerRepair$RepairMode
-  * Default: DEFAULT
-
-  Whether allow repairing when durability would overflow
-
-* abortOnSuccess
+* isSneak
 
   * Type: boolean
   * Default: false
 
-  Abort subsequence execution of powers when success
-
-* abortOnFailure
-
-  * Type: boolean
-  * Default: false
-
-  Abort subsequence execution of powers when fail
+  Whether require sneaking to trigger this power
 
 * material
 
@@ -79,12 +98,19 @@ Repair the item with some material
 
   Material to be consumed
 
-* cooldown
+* mode
 
-  * Type: int
-  * Default: 0
+  * Type: Repair$RepairMode
+  * Default: DEFAULT
 
-  Cooldown of the power, in ticks.
+  Whether allow repairing when durability would overflow
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
 
 * showFailMsg
 
@@ -93,31 +119,12 @@ Repair the item with some material
 
   Whether to show message when not enought material
 
-* customMessage
+* triggers
 
-  * Type: String
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
 
-  Custom message when not enought material
-
-* isSneak
-
-  * Type: boolean
-  * Default: false
-
-  Whether require sneaking to trigger this power
-
-* allowBreak
-
-  * Type: boolean
-  * Default: true
-
-  Allow repairing with negative durability to breaking the item
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

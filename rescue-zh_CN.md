@@ -22,19 +22,19 @@
 
 ## 属性
 
-* healthTrigger
-
-  * 类型：int
-  * 默认：4
-
-  血量触发
-
 * useBed
 
   * 类型：boolean
   * 默认：true
 
   是否回床（而非出生点）
+
+* healthTrigger
+
+  * 类型：int
+  * 默认：4
+
+  血量触发
 
 * cost
 
@@ -52,8 +52,8 @@
 
 * cooldown
 
-  * 类型：long
-  * 默认：20
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
 

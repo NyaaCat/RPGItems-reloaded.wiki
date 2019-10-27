@@ -30,6 +30,12 @@ Restore health by damage dealt
 
   Chance of triggering this power, in percentage
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * cost
 
   * Type: int
@@ -50,12 +56,6 @@ Restore health by damage dealt
   * Default: HIT
 
   Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

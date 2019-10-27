@@ -22,12 +22,11 @@ Preserve all lore lines match the regex
 
 ## Properties
 
-* regex
+* desc
 
   * Type: String
-  * **Required**
 
-  Regex to filter the lore
+  Display text
 
 * find
 
@@ -36,11 +35,12 @@ Preserve all lore lines match the regex
 
   Only requires the regex finds in lore line (instead of matches).
 
-* desc
+* regex
 
   * Type: String
+  * **Required**
 
-  Display text
+  Regex to filter the lore
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

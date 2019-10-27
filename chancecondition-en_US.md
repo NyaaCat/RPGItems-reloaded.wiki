@@ -29,12 +29,17 @@ Condition that met by chance
 
   chance, in percentage
 
-* isStatic
+* displayText
 
-  * Type: boolean
-  * Default: false
+  * Type: String
 
-  Whether only check this condition once.
+  Display text of this power.
+
+* id
+
+  * Type: String
+
+  ID of this condition/selector.
 
 * isCritical
 
@@ -43,11 +48,12 @@ Condition that met by chance
 
   Whether abort current trigger if this condition fails.
 
-* id
+* isStatic
 
-  * Type: String
+  * Type: boolean
+  * Default: false
 
-  ID of this condition/selector.
+  Whether only check this condition once.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -22,25 +22,25 @@ Fire active tnt
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
   * Default: 0
 
   Durability cost of the power.
-
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

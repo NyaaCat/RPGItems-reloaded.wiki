@@ -23,13 +23,6 @@
 
 ## 属性
 
-* chance
-
-  * 类型：int
-  * 默认：20
-
-  触发几率，1/n
-
 * cost
 
   * 类型：int
@@ -37,18 +30,25 @@
 
   技能的耐久消耗量。
 
-* triggers
+* chance
 
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：HIT,PROJECTILE_HIT
+  * 类型：int
+  * 默认：20
 
-  技能的触发。
+  触发几率，1/n
 
 * conditions
 
   * 类型：Set&lt;String&gt;
 
   技能的条件。
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：HIT,PROJECTILE_HIT
+
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

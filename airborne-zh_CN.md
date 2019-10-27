@@ -22,6 +22,13 @@
 
 ## 属性
 
+* setBaseDamage
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
 * cap
 
   * 类型：double

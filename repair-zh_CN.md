@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -30,19 +30,19 @@
 
   所需材料数量
 
-* display
-
-  * 类型：String
-  * **必填**
-
-  技能的提示文字。
-
 * durability
 
   * 类型：int
   * 默认：20
 
   修复耐久值
+
+* display
+
+  * 类型：String
+  * **必填**
+
+  技能的提示文字。
 
 * triggers
 
@@ -51,12 +51,12 @@
 
   技能的触发。
 
-* mode
+* abortOnFailure
 
-  * 类型：PowerRepair$RepairMode
-  * 默认：DEFAULT
+  * 类型：boolean
+  * 默认：false
 
-  是否允许耐久溢出
+  修理失败时中止后续技能
 
 * abortOnSuccess
 
@@ -65,12 +65,19 @@
 
   修理成功后中止后续技能
 
-* abortOnFailure
+* mode
+
+  * 类型：Repair$RepairMode
+  * 默认：DEFAULT
+
+  是否允许耐久溢出
+
+* requireHurtByEntity
 
   * 类型：boolean
-  * 默认：false
+  * 默认：true
 
-  修理失败时中止后续技能
+  MISSING_LANG<message.power.no_description>
 
 * material
 
@@ -79,19 +86,19 @@
 
   修理用材料
 
-* cooldown
-
-  * 类型：int
-  * 默认：0
-
-  技能的冷却时间，以游戏刻为单位。
-
 * showFailMsg
 
   * 类型：boolean
   * 默认：true
 
   是否显示提示
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
 
 * customMessage
 

@@ -9,7 +9,7 @@ Full Name: `rpgitems:gunfu`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `PROJECTILE_LAUNCH`.
+Trigger: `BOW_SHOOT`, `PROJECTILE_LAUNCH`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,12 +22,18 @@ Make projectiles track enemies
 
 ## Properties
 
-* maxTicks
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
 
   * Type: int
-  * Default: 200
+  * Default: 0
 
-  Maximum ticks tracking
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -36,6 +42,13 @@ Make projectiles track enemies
 
   Durability cost of the power.
 
+* delay
+
+  * Type: int
+  * Default: 0
+
+  MISSING_LANG<message.power.no_description>
+
 * distance
 
   * Type: double
@@ -43,19 +56,12 @@ Make projectiles track enemies
 
   Maximum distance to lock enemy
 
-* velFactor
+* forceFactor
 
   * Type: double
-  * Default: 0.05
+  * Default: 1.5
 
-  Factor of velocity change per tick
-
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
+  MISSING_LANG<message.power.no_description>
 
 * initVelFactor
 
@@ -64,12 +70,12 @@ Make projectiles track enemies
 
   Factor of init velocity
 
-* viewAngle
+* maxTicks
 
-  * Type: double
-  * Default: 30.0
+  * Type: int
+  * Default: 200
 
-  Maximum view angle to lock enemy
+  Maximum ticks tracking
 
 * selectors
 
@@ -77,11 +83,19 @@ Make projectiles track enemies
 
   Selectors for this power.
 
-* conditions
+* velFactor
 
-  * Type: Set&lt;String&gt;
+  * Type: double
+  * Default: 0.05
 
-  Conditions of this power.
+  Factor of velocity change per tick
+
+* viewAngle
+
+  * Type: double
+  * Default: 30.0
+
+  Maximum view angle to lock enemy
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

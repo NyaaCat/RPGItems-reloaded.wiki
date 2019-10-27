@@ -22,6 +22,12 @@
 
 ## 属性
 
+* displayText
+
+  * 类型：String
+
+  技能的提示文字。
+
 * isStatic
 
   * 类型：boolean

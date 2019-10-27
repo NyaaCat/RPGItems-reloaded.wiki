@@ -9,8 +9,8 @@
 
 来源插件：`RPGItems`
 
-默认触发：`ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。  
-可用触发：`ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+默认触发：`RIGHT_CLICK`。  
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -30,6 +30,13 @@
 
   失败时中止
 
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
+
 * showFailMessage
 
   * 类型：boolean
@@ -40,22 +47,22 @@
 * cooldown
 
   * 类型：int
-  * 默认：20
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
-
-* triggers
-
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：ATTACHMENT,HIT,LEFT_CLICK,OFFHAND_CLICK,RIGHT_CLICK,SNEAK,SPRINT
-
-  技能的触发。
 
 * conditions
 
   * 类型：Set&lt;String&gt;
 
   技能的条件。
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
+
+  技能的触发。
 
 * amountToPlayer
 

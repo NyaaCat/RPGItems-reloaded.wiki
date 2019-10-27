@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `HIT`, `HIT_TAKEN`, `LEFT_CLICK`, `LIVINGENTITY`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `LIVINGENTITY`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -30,13 +30,6 @@
 
   弹射物类型
 
-* amount
-
-  * 类型：int
-  * 默认：5
-
-  弹射物的数量
-
 * burstCount
 
   * 类型：int
@@ -44,10 +37,17 @@
 
   发射次数
 
+* amount
+
+  * 类型：int
+  * 默认：5
+
+  弹射物的数量
+
 * cost
 
   * 类型：int
-  * 默认：1
+  * 默认：0
 
   技能的耐久消耗量。
 
@@ -64,19 +64,12 @@
 
   弹射物的散射角
 
-* isCone
-
-  * 类型：boolean
-  * **必填**
-
-  是否以锥形发射弹射物
-
-* setFireballDirection
+* suppressArrow
 
   * 类型：boolean
   * 默认：false
 
-  是否设置火球的方向使其不偏离
+  MISSING_LANG<message.power.no_description>
 
 * triggers
 
@@ -85,12 +78,19 @@
 
   技能的触发。
 
-* speed
+* setFireballDirection
 
-  * 类型：double
-  * 默认：1.0
+  * 类型：boolean
+  * 默认：false
 
-  弹射物速度
+  是否设置火球的方向使其不偏离
+
+* isCone
+
+  * 类型：boolean
+  * **必填**
+
+  是否以锥形发射弹射物
 
 * burstInterval
 
@@ -98,6 +98,27 @@
   * 默认：1
 
   每次发射之间的间隔
+
+* speed
+
+  * 类型：double
+  * 默认：1.0
+
+  弹射物速度
+
+* applyForce
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * gravity
 
@@ -114,7 +135,7 @@
 
 * cooldown
 
-  * 类型：long
+  * 类型：int
   * **必填**
 
   技能的冷却时间，以游戏刻为单位。

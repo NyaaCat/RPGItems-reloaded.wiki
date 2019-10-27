@@ -22,18 +22,18 @@
 
 ## 属性
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * foodpoints
 
   * 类型：int
   * 默认：0
 
   饱食度
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

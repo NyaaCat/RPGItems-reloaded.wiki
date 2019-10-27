@@ -23,6 +23,26 @@ Fire an fireblock that burns entities hit
 
 ## Properties
 
+* burnduration
+
+  * Type: int
+  * Default: 40
+
+  Duration of the fire, in ticks
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
@@ -37,19 +57,11 @@ Fire an fireblock that burns entities hit
 
   Maximum distance
 
-* burnduration
+* selectors
 
-  * Type: int
-  * Default: 40
+  * Type: Set&lt;String&gt;
 
-  Duration of the fire, in ticks
-
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
+  Selectors for this power.
 
 * triggers
 
@@ -57,18 +69,6 @@ Fire an fireblock that burns entities hit
   * Default: RIGHT_CLICK
 
   Triggers of this power.
-
-* selectors
-
-  * Type: Set&lt;String&gt;
-
-  Selectors for this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

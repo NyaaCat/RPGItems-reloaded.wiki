@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`LEFT_CLICK`, `RIGHT_CLICK`。
+可用触发：`ATTACHMENT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +22,13 @@
 <!-- endCustomDescription -->
 
 ## 属性
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * cost
 
@@ -37,18 +44,18 @@
 
   技能的冷却时间，以游戏刻为单位。
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * triggers
 
   * 类型：Set&lt;Trigger&gt;
   * 默认：RIGHT_CLICK
 
   技能的触发。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -29,19 +29,19 @@
 
   持续时间，游戏刻
 
-* chance
-
-  * 类型：int
-  * 默认：20
-
-  触发几率，1/n
-
 * cost
 
   * 类型：int
   * 默认：0
 
   技能的耐久消耗量。
+
+* chance
+
+  * 类型：int
+  * 默认：20
+
+  触发几率，1/n
 
 * amplifier
 
@@ -50,18 +50,18 @@
 
   效果倍率
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * type
 
   * 类型：PotionEffectType
   * 默认：HARM
 
   状态效果
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

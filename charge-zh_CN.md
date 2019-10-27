@@ -22,6 +22,13 @@
 
 ## 属性
 
+* setBaseDamage
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
 * cap
 
   * 类型：double
@@ -29,19 +36,19 @@
 
   最大伤害
 
-* percentage
-
-  * 类型：int
-  * 默认：30
-
-  冲刺时伤害提升的比例
-
 * speedPercentage
 
   * 类型：int
   * 默认：20
 
   速度高于默认速度时，每一倍速度的伤害提升
+
+* percentage
+
+  * 类型：int
+  * 默认：30
+
+  冲刺时伤害提升的比例
 
 * conditions
 

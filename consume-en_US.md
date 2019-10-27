@@ -10,7 +10,7 @@ Full Name: `rpgitems:consume`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `LEFT_CLICK`, `RIGHT_CLICK`.
+All available Trigger: `ATTACHMENT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,12 +23,11 @@ Remove one item on click.
 
 ## Properties
 
-* cost
+* conditions
 
-  * Type: int
-  * Default: 0
+  * Type: Set&lt;String&gt;
 
-  Durability cost of the power.
+  Conditions of this power.
 
 * cooldown
 
@@ -37,18 +36,26 @@ Remove one item on click.
 
   Cooldown of the power, in ticks.
 
+* cost
+
+  * Type: int
+  * Default: 0
+
+  Durability cost of the power.
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
 * triggers
 
   * Type: Set&lt;Trigger&gt;
   * Default: RIGHT_CLICK
 
   Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

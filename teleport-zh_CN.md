@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`PROJECTILE_HIT`, `RIGHT_CLICK`。  
-可用触发：`PROJECTILE_HIT`, `RIGHT_CLICK`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `PROJECTILE_HIT`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -39,17 +39,23 @@
 
 * cooldown
 
-  * 类型：long
-  * 默认：20
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
 
 * targetMode
 
-  * 类型：PowerTeleport$TargetMode
+  * 类型：Teleport$TargetMode
   * 默认：DEFAULT
 
   寻找传送点的模式
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
 
 * triggers
 
@@ -57,12 +63,6 @@
   * 默认：PROJECTILE_HIT,RIGHT_CLICK
 
   技能的触发。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

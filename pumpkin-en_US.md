@@ -22,19 +22,18 @@ When hit skeleton or zombie, make them wear pumpkin head
 
 ## Properties
 
-* drop
-
-  * Type: double
-  * Default: 0.0
-
-  Drop chance of the pumpkin, 0.0~1.0
-
 * chance
 
   * Type: int
   * **Required**
 
   Chance of triggering this power, in percentage
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
 
 * cost
 
@@ -43,11 +42,12 @@ When hit skeleton or zombie, make them wear pumpkin head
 
   Durability cost of the power.
 
-* conditions
+* drop
 
-  * Type: Set&lt;String&gt;
+  * Type: double
+  * Default: 0.0
 
-  Conditions of this power.
+  Drop chance of the pumpkin, 0.0~1.0
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

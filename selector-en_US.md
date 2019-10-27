@@ -22,41 +22,17 @@ Provide a selector for some AOE power
 
 ## Properties
 
-* display
-
-  * Type: String
-
-  Display text of this power.
-
 * count
 
   * Type: Integer
 
   Count of target entities
 
-* team
+* display
 
   * Type: String
 
-  Selecting targets by team(s), `MUST_ON,!MUST_NOT_ON`
-
-* type
-
-  * Type: String
-
-  Type(s) of target entities
-
-* score
-
-  * Type: String
-
-  Selecting targets by score(s), `score_name:min,max another_score_name:min,max`
-
-* r
-
-  * Type: Integer
-
-  Selects only targets less than r blocks from reference position
+  Display text of this power.
 
 * dx
 
@@ -76,6 +52,48 @@ Provide a selector for some AOE power
 
   Selects only targets less than dx blocks in Z-axis from reference position
 
+* id
+
+  * Type: String
+
+  ID of this power, should be unique on this item
+
+* r
+
+  * Type: Integer
+
+  Selects only targets less than r blocks from reference position
+
+* rm
+
+  * Type: Integer
+
+  Selects only targets more than rm blocks from reference position
+
+* score
+
+  * Type: String
+
+  Selecting targets by score(s), `score_name:min,max another_score_name:min,max`
+
+* tag
+
+  * Type: String
+
+  Selecting targets by tag(s), `MUST_HAVE,!MUST_NOT_HAVE`
+
+* team
+
+  * Type: String
+
+  Selecting targets by team(s), `MUST_ON,!MUST_NOT_ON`
+
+* type
+
+  * Type: String
+
+  Type(s) of target entities
+
 * x
 
   * Type: String
@@ -93,24 +111,6 @@ Provide a selector for some AOE power
   * Type: String
 
   Z-coordinate of reference position, tilde notation is available. Use player's current position if empty
-
-* id
-
-  * Type: String
-
-  ID of this power, should be unique on this item
-
-* rm
-
-  * Type: Integer
-
-  Selects only targets more than rm blocks from reference position
-
-* tag
-
-  * Type: String
-
-  Selecting targets by tag(s), `MUST_HAVE,!MUST_NOT_HAVE`
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -22,17 +22,23 @@
 
 ## 属性
 
-* slots
+* displayText
 
-  * 类型：Set&lt;EquipmentSlot&gt;
+  * 类型：String
 
-  装备栏
+  技能的提示文字。
 
 * itemStack
 
   * 类型：ItemStack
 
   玩家需要装备的物品
+
+* slots
+
+  * 类型：Set&lt;EquipmentSlot&gt;
+
+  装备栏
 
 * material
 

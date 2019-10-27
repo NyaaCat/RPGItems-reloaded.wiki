@@ -9,7 +9,8 @@ Full Name: `rpgitems:skyhook`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `RIGHT_CLICK`.
+Default Trigger: `RIGHT_CLICK`.  
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,26 +23,25 @@ Hook on to some material
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
   * Default: 0
 
   Durability cost of the power.
-
-* railMaterial
-
-  * Type: Material
-  * **Required**
-
-  Material that can hooks on
-
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
 
 * hookDistance
 
@@ -50,18 +50,26 @@ Hook on to some material
 
   Maximum distance
 
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
-
 * hookingTickCost
 
   * Type: int
   * Default: 0
 
   Cost per tick hooking
+
+* railMaterial
+
+  * Type: Material
+  * **Required**
+
+  Material that can hooks on
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
+
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

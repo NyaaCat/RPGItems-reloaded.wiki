@@ -22,23 +22,15 @@ Catch an entity
 
 ## Properties
 
-* maxTicks
+* conditions
 
-  * Type: int
-  * Default: 200
+  * Type: Set&lt;String&gt;
 
-  Maximum ticks catching
-
-* throwSpeed
-
-  * Type: double
-  * Default: 0.0
-
-  Speed throwing entity
+  Conditions of this power.
 
 * cooldown
 
-  * Type: long
+  * Type: int
   * Default: 20
 
   Cooldown of the power, in ticks.
@@ -50,17 +42,25 @@ Catch an entity
 
   Maximum distance to catch
 
+* maxTicks
+
+  * Type: int
+  * Default: 200
+
+  Maximum ticks catching
+
 * selectors
 
   * Type: Set&lt;String&gt;
 
   Selectors for this power.
 
-* conditions
+* throwSpeed
 
-  * Type: Set&lt;String&gt;
+  * Type: double
+  * Default: 0.0
 
-  Conditions of this power.
+  Speed throwing entity
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

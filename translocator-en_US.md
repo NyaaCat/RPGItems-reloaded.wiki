@@ -22,6 +22,19 @@ Throw an translocator and teleport to it later
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 80
+
+  Cooldown of the power, in ticks.
+
 * setupCost
 
   * Type: int
@@ -29,25 +42,19 @@ Throw an translocator and teleport to it later
 
   Cost to setup an translocator
 
+* speed
+
+  * Type: double
+  * Default: 1.0
+
+  MISSING_LANG<message.power.no_description>
+
 * tpCost
 
   * Type: int
   * Default: 0
 
   Cost to teleport to the translocator
-
-* cooldown
-
-  * Type: long
-  * Default: 80
-
-  Cooldown of the power, in ticks.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

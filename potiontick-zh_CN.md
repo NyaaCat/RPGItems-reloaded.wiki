@@ -9,7 +9,8 @@
 
 来源插件：`RPGItems`
 
-触发：`TICK`。
+默认触发：`TICK`。  
+可用触发：`SNEAKING`, `TICK`, `TICK_OFFHAND`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -50,13 +51,6 @@
 
   清除状态效果而非施放
 
-* amplifier
-
-  * 类型：int
-  * **必填**
-
-  效果倍率
-
 * interval
 
   * 类型：int
@@ -64,11 +58,25 @@
 
   间隔时间，游戏刻
 
+* amplifier
+
+  * 类型：int
+  * **必填**
+
+  效果倍率
+
 * conditions
 
   * 类型：Set&lt;String&gt;
 
   技能的条件。
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：TICK
+
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

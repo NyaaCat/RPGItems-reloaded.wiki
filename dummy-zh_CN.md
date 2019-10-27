@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `PICKUP_OFF_HAND`, `PLACE_OFF_HAND`, `PROJECTILE_HIT`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`, `SWAP_TO_MAINHAND`, `SWAP_TO_OFFHAND`, `TICK`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `LIVINGENTITY`, `OFFHAND_CLICK`, `PICKUP_OFF_HAND`, `PLACE_OFF_HAND`, `PROJECTILE_HIT`, `RIGHT_CLICK`, `SNEAK`, `SNEAKING`, `SPRINT`, `SWAP_TO_MAINHAND`, `SWAP_TO_OFFHAND`, `TICK`, `TICK_OFFHAND`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -50,12 +50,33 @@
 
   技能的触发。
 
-* costResult
+* doEnchReduceCost
 
-  * 类型：TriggerResult
-  * 默认：COST
+  * 类型：boolean
+  * 默认：false
 
-  无法消耗耐久时的结果
+  MISSING_LANG<message.power.no_description>
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
+
+* enchantmentType
+
+  * 类型：String
+  * 默认：unbreaking
+
+  MISSING_LANG<message.power.no_description>
+
+* enchCostPercentage
+
+  * 类型：double
+  * 默认：6.0
+
+  MISSING_LANG<message.power.no_description>
 
 * showCDWarning
 
@@ -63,6 +84,13 @@
   * 默认：true
 
   是否显示冷却消息
+
+* costResult
+
+  * 类型：TriggerResult
+  * 默认：COST
+
+  无法消耗耐久时的结果
 
 * checkDurabilityBound
 
@@ -78,10 +106,17 @@
 
   冷却时的结果
 
+* globalCooldown
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
 * cooldown
 
-  * 类型：long
-  * 默认：20
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
 
@@ -92,11 +127,25 @@
 
   冷却时间的标识
 
+* costByEnchantment
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
 * conditions
 
   * 类型：Set&lt;String&gt;
 
   技能的条件。
+
+* costByDamage
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -10,7 +10,7 @@ Full Name: `rpgitems:deflect`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `HIT_TAKEN`, `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `HIT_TAKEN`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,17 +23,30 @@ Deflect arrows or fireballs towards player
 
 ## Properties
 
-* duration
+* chance
 
   * Type: int
   * Default: 50
 
-  Duration of this power, in ticks
+  Chance in percentage of triggering this power in passive mode
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
 
 * cooldownpassive
 
   * Type: int
-  * Default: 20
+  * Default: 0
 
   Cooldown time of this power in passive mode
 
@@ -44,13 +57,6 @@ Deflect arrows or fireballs towards player
 
   Durability cost of the power.
 
-* chance
-
-  * Type: int
-  * Default: 50
-
-  Chance in percentage of triggering this power in passive mode
-
 * deflectCost
 
   * Type: int
@@ -58,12 +64,12 @@ Deflect arrows or fireballs towards player
 
   Cost for each deflect
 
-* cooldown
+* duration
 
   * Type: int
-  * Default: 20
+  * Default: 50
 
-  Cooldown of the power, in ticks.
+  Duration of this power, in ticks
 
 * facing
 
@@ -78,12 +84,6 @@ Deflect arrows or fireballs towards player
   * Default: RIGHT_CLICK
 
   Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

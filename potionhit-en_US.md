@@ -22,12 +22,12 @@ Apply effect to enemy when hit
 
 ## Properties
 
-* duration
+* amplifier
 
   * Type: int
   * **Required**
 
-  Duration of potion effect, in ticks
+  Amplifier of potion effect
 
 * chance
 
@@ -36,6 +36,12 @@ Apply effect to enemy when hit
 
   Chance of triggering this power, 1/n
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * cost
 
   * Type: int
@@ -43,12 +49,12 @@ Apply effect to enemy when hit
 
   Durability cost of the power.
 
-* amplifier
+* duration
 
   * Type: int
   * **Required**
 
-  Amplifier of potion effect
+  Duration of potion effect, in ticks
 
 * type
 
@@ -56,12 +62,6 @@ Apply effect to enemy when hit
   * Default: HARM
 
   Type of potion effect
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

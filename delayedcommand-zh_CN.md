@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,12 +23,12 @@
 
 ## 属性
 
-* delay
+* requireHurtByEntity
 
-  * 类型：int
-  * **必填**
+  * 类型：boolean
+  * 默认：true
 
-  执行命令前的延迟
+  MISSING_LANG<message.power.no_description>
 
 * cost
 
@@ -36,6 +36,13 @@
   * 默认：0
 
   技能的耐久消耗量。
+
+* delay
+
+  * 类型：int
+  * **必填**
+
+  执行命令前的延迟
 
 * display
 
@@ -46,7 +53,7 @@
 
 * cooldown
 
-  * 类型：long
+  * 类型：int
   * **必填**
 
   技能的冷却时间，以游戏刻为单位。
@@ -57,18 +64,18 @@
 
   执行指令所需的临时权限
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * triggers
 
   * 类型：Set&lt;Trigger&gt;
   * 默认：RIGHT_CLICK
 
   技能的触发。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * command
 

@@ -10,7 +10,7 @@ Full Name: `rpgitems:attract`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`, `TICK`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SNEAKING`, `SPRINT`, `TICK`, `TICK_OFFHAND`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,47 +22,6 @@ Pull around mobs in to player
 <!-- endCustomDescription -->
 
 ## Properties
-
-* attractingTickCost
-
-  * Type: int
-  * Default: 0
-
-  Durability cost per tick when attracting.
-
-* cost
-
-  * Type: int
-  * Default: 0
-
-  Durability cost of the power.
-
-* maxSpeed
-
-  * Type: double
-  * Default: 0.4
-
-  Maximum speed when attracting.
-
-* triggers
-
-  * Type: Set&lt;Trigger&gt;
-  * Default: RIGHT_CLICK
-
-  Triggers of this power.
-
-* selectors
-
-  * Type: Set&lt;String&gt;
-
-  Selectors for this power.
-
-* duration
-
-  * Type: int
-  * Default: 5
-
-  Duration of this power when triggered by click in tick.
 
 * attractPlayer
 
@@ -78,12 +37,46 @@ Pull around mobs in to player
 
   Durability cost per entity one tick when attracting.
 
+* attractingTickCost
+
+  * Type: int
+  * Default: 0
+
+  Durability cost per tick when attracting.
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * cooldown
 
-  * Type: long
-  * Default: 20
+  * Type: int
+  * Default: 0
 
   Cooldown of the power, in ticks.
+
+* cost
+
+  * Type: int
+  * Default: 0
+
+  Durability cost of the power.
+
+* duration
+
+  * Type: int
+  * Default: 5
+
+  Duration of this power when triggered by click in tick.
+
+* maxSpeed
+
+  * Type: double
+  * Default: 0.4
+
+  Maximum speed when attracting.
 
 * radius
 
@@ -92,11 +85,25 @@ Pull around mobs in to player
 
   Effective range in blocks.
 
-* conditions
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
+* selectors
 
   * Type: Set&lt;String&gt;
 
-  Conditions of this power.
+  Selectors for this power.
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
+
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

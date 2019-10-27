@@ -9,7 +9,8 @@
 
 来源插件：`RPGItems`
 
-触发：`RIGHT_CLICK`。
+默认触发：`RIGHT_CLICK`。  
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -36,13 +37,6 @@
 
   技能的耐久消耗量。
 
-* cooldown
-
-  * 类型：long
-  * 默认：20
-
-  技能的冷却时间，以游戏刻为单位。
-
 * count
 
   * 类型：int
@@ -50,11 +44,25 @@
 
   数量
 
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
+
 * conditions
 
   * 类型：Set&lt;String&gt;
 
   技能的条件。
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
+
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

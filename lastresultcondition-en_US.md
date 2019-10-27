@@ -22,6 +22,12 @@ Requires result of last power is in a set
 
 ## Properties
 
+* displayText
+
+  * Type: String
+
+  Display text of this power.
+
 * failOnNoResult
 
   * Type: boolean
@@ -29,12 +35,11 @@ Requires result of last power is in a set
 
   Whether fails when no power
 
-* okResults
+* id
 
-  * Type: Set&lt;TriggerResult&gt;
-  * Default: OK
+  * Type: String
 
-  Allowed result
+  ID of this condition/selector.
 
 * isCritical
 
@@ -43,11 +48,12 @@ Requires result of last power is in a set
 
   Whether abort current trigger if this condition fails.
 
-* id
+* okResults
 
-  * Type: String
+  * Type: Set&lt;TriggerResult&gt;
+  * Default: OK
 
-  ID of this condition/selector.
+  Allowed result
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SNEAKING`, `SPRINT`, `TICK`, `TICK_OFFHAND`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -28,6 +28,13 @@
   * 类型：List&lt;EquipmentSlot&gt;
 
   可以使用的装备栏
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * allowedInvSlots
 
@@ -48,12 +55,11 @@
 
   可以使用的 RPGItem
 
-* triggers
+* conditions
 
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：RIGHT_CLICK
+  * 类型：Set&lt;String&gt;
 
-  技能的触发。
+  技能的条件。
 
 * selectors
 
@@ -61,11 +67,12 @@
 
   应用到本技能的选择器。
 
-* conditions
+* triggers
 
-  * 类型：Set&lt;String&gt;
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
 
-  技能的条件。
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

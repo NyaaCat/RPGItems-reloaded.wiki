@@ -9,7 +9,7 @@
 
 来源插件：`RPGItems`
 
-触发：`PROJECTILE_LAUNCH`。
+触发：`BOW_SHOOT`, `PROJECTILE_LAUNCH`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -43,6 +43,33 @@
 
   最大索敌距离
 
+* forceFactor
+
+  * 类型：double
+  * 默认：1.5
+
+  MISSING_LANG<message.power.no_description>
+
+* initVelFactor
+
+  * 类型：double
+  * 默认：0.5
+
+  初速度倍率
+
+* selectors
+
+  * 类型：Set&lt;String&gt;
+
+  应用到本技能的选择器。
+
+* delay
+
+  * 类型：int
+  * 默认：0
+
+  MISSING_LANG<message.power.no_description>
+
 * velFactor
 
   * 类型：double
@@ -52,17 +79,10 @@
 
 * cooldown
 
-  * 类型：long
-  * 默认：20
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
-
-* initVelFactor
-
-  * 类型：double
-  * 默认：0.5
-
-  初速度倍率
 
 * viewAngle
 
@@ -70,12 +90,6 @@
   * 默认：30.0
 
   最大索敌视角，度
-
-* selectors
-
-  * 类型：Set&lt;String&gt;
-
-  应用到本技能的选择器。
 
 * conditions
 

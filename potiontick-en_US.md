@@ -9,7 +9,8 @@ Full Name: `rpgitems:potiontick`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `TICK`.
+Default Trigger: `TICK`.  
+All available Trigger: `SNEAKING`, `TICK`, `TICK_OFFHAND`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,26 +23,12 @@ Apply effect to player when equipped
 
 ## Properties
 
-* duration
+* amplifier
 
   * Type: int
-  * Default: 60
+  * **Required**
 
-  Time of potion effect, in ticks
-
-* cost
-
-  * Type: int
-  * Default: 0
-
-  Durability cost of the power.
-
-* effect
-
-  * Type: PotionEffectType
-  * Default: SPEED
-
-  Type of potion effect
+  Amplifier of potion effect
 
 * clear
 
@@ -50,12 +37,32 @@ Apply effect to player when equipped
 
   Whether to remove the effect instead of adding it
 
-* amplifier
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cost
 
   * Type: int
-  * **Required**
+  * Default: 0
 
-  Amplifier of potion effect
+  Durability cost of the power.
+
+* duration
+
+  * Type: int
+  * Default: 60
+
+  Time of potion effect, in ticks
+
+* effect
+
+  * Type: PotionEffectType
+  * Default: SPEED
+
+  Type of potion effect
 
 * interval
 
@@ -64,11 +71,12 @@ Apply effect to player when equipped
 
   Interval of this power
 
-* conditions
+* triggers
 
-  * Type: Set&lt;String&gt;
+  * Type: Set&lt;Trigger&gt;
+  * Default: TICK
 
-  Conditions of this power.
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

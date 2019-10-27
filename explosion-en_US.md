@@ -30,6 +30,12 @@ Make a explosion that caused by the player
 
   Chance of triggering this power, in percentage
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * cost
 
   * Type: int
@@ -44,12 +50,12 @@ Make a explosion that caused by the player
 
   Maximum distance
 
-* power
+* explosionPower
 
   * Type: float
   * Default: 4.0
 
-  Power of explosion. 4 for TNT
+  MISSING_LANG<message.power.no_description>
 
 * triggers
 
@@ -57,12 +63,6 @@ Make a explosion that caused by the player
   * Default: PROJECTILE_HIT
 
   Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

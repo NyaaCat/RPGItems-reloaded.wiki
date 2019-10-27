@@ -94,11 +94,11 @@
 
   Z坐标基准位置，可用波浪线
 
-* id
+* tag
 
   * 类型：String
 
-  选择器的 ID，应在物品上唯一
+  计分板标签，`MUST_HAVE,!MUST_NOT_HAVE`
 
 * rm
 
@@ -106,11 +106,11 @@
 
   距基准位置最短距离
 
-* tag
+* id
 
   * 类型：String
 
-  计分板标签，`MUST_HAVE,!MUST_NOT_HAVE`
+  选择器的 ID，应在物品上唯一
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

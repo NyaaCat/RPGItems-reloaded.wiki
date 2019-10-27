@@ -22,18 +22,18 @@ Restore food points when eaten
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * foodpoints
 
   * Type: int
   * Default: 0
 
   Food Points
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

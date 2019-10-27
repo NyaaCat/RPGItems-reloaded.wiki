@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`HIT`。  
-可用触发：`ATTACHMENT`, `HIT`, `HURT`, `LEFT_CLICK`, `LIVINGENTITY`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+可用触发：`HIT`, `LIVINGENTITY`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +22,13 @@
 <!-- endCustomDescription -->
 
 ## 属性
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * cost
 
@@ -39,7 +46,7 @@
 
 * cooldown
 
-  * 类型：long
+  * 类型：int
   * **必填**
 
   技能的冷却时间，以游戏刻为单位。
@@ -50,6 +57,12 @@
 
   执行指令所需的临时权限
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * triggers
 
   * 类型：Set&lt;Trigger&gt;
@@ -57,24 +70,18 @@
 
   技能的触发。
 
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
-
-* command
-
-  * 类型：String
-
-  执行的命令
-
 * minDamage
 
   * 类型：double
   * 默认：0.0
 
   触发最小的伤害
+
+* command
+
+  * 类型：String
+
+  执行的命令
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

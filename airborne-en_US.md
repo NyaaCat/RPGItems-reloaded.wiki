@@ -29,6 +29,12 @@ Do more damage when gliding
 
   Maximum damage done by this power
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * percentage
 
   * Type: int
@@ -36,11 +42,12 @@ Do more damage when gliding
 
   Damage increase in percentage when gliding
 
-* conditions
+* setBaseDamage
 
-  * Type: Set&lt;String&gt;
+  * Type: boolean
+  * Default: false
 
-  Conditions of this power.
+  MISSING_LANG<message.power.no_description>
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

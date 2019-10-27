@@ -10,7 +10,7 @@ Full Name: `rpgitems:command`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +22,25 @@ Run a command on click.
 <!-- endCustomDescription -->
 
 ## Properties
+
+* command
+
+  * Type: String
+
+  Command to be executed
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * **Required**
+
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -37,18 +56,18 @@ Run a command on click.
 
   Display text of this power.
 
-* cooldown
-
-  * Type: long
-  * **Required**
-
-  Cooldown of the power, in ticks.
-
 * permission
 
   * Type: String
 
   Permission that will be given to user executing command
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
 
 * triggers
 
@@ -56,18 +75,6 @@ Run a command on click.
   * Default: RIGHT_CLICK
 
   Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
-
-* command
-
-  * Type: String
-
-  Command to be executed
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -9,7 +9,8 @@
 
 来源插件：`RPGItems`
 
-触发：`RIGHT_CLICK`。
+默认触发：`RIGHT_CLICK`。  
+可用触发：`ATTACHMENT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -21,6 +22,13 @@
 <!-- endCustomDescription -->
 
 ## 属性
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * cost
 
@@ -36,18 +44,25 @@
 
   技能的冷却时间，以游戏刻为单位。
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
+
+  技能的触发。
+
 * radius
 
   * 类型：int
   * **必填**
 
   护盾的半径
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * ttl
 
@@ -56,19 +71,19 @@
 
   护盾的持续时间
 
-* height
-
-  * 类型：int
-  * **必填**
-
-  护盾的高度
-
 * base
 
   * 类型：int
   * **必填**
 
   护盾的地基
+
+* height
+
+  * 类型：int
+  * **必填**
+
+  护盾的高度
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

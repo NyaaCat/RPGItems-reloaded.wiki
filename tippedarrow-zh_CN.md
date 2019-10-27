@@ -38,7 +38,7 @@
 
 * cooldown
 
-  * 类型：long
+  * 类型：int
   * **必填**
 
   技能的冷却时间，以游戏刻为单位。
@@ -50,18 +50,18 @@
 
   效果倍率
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * type
 
   * 类型：PotionEffectType
   * **必填**
 
   药箭的状态效果
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

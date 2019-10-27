@@ -10,7 +10,7 @@ Full Name: `rpgitems:scoreboard`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `HIT`, `HIT_TAKEN`, `LEFT_CLICK`, `OFFHAND_CLICK`, `PICKUP_OFF_HAND`, `PLACE_OFF_HAND`, `PROJECTILE_HIT`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`, `SWAP_TO_MAINHAND`, `SWAP_TO_OFFHAND`, `TICK`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `PICKUP_OFF_HAND`, `PLACE_OFF_HAND`, `PROJECTILE_HIT`, `RIGHT_CLICK`, `SNEAK`, `SNEAKING`, `SPRINT`, `SWAP_TO_MAINHAND`, `SWAP_TO_OFFHAND`, `TICK`, `TICK_OFFHAND`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -30,6 +30,19 @@ Add/remove tag/team to/from player's scoreboard
 
   Abort subsequence execution of powers when success
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
@@ -37,12 +50,39 @@ Add/remove tag/team to/from player's scoreboard
 
   Durability cost of the power.
 
-* cooldown
+* delay
 
   * Type: long
   * Default: 20
 
-  Cooldown of the power, in ticks.
+  MISSING_LANG<message.power.no_description>
+
+* objective
+
+  * Type: String
+
+  MISSING_LANG<message.power.no_description>
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
+* reverseTagAfterDelay
+
+  * Type: boolean
+  * Default: false
+
+  MISSING_LANG<message.power.no_description>
+
+* scoreOperation
+
+  * Type: Scoreboard$ScoreboardOperation
+  * Default: NO_OP
+
+  MISSING_LANG<message.power.no_description>
 
 * tag
 
@@ -63,11 +103,12 @@ Add/remove tag/team to/from player's scoreboard
 
   Triggers of this power.
 
-* conditions
+* value
 
-  * Type: Set&lt;String&gt;
+  * Type: int
+  * Default: 0
 
-  Conditions of this power.
+  MISSING_LANG<message.power.no_description>
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

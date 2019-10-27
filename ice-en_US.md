@@ -9,7 +9,8 @@ Full Name: `rpgitems:ice`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+Default Trigger: `RIGHT_CLICK`.  
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +23,19 @@ Fire an ice block, then create a box of ice on impact
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
@@ -29,24 +43,18 @@ Fire an ice block, then create a box of ice on impact
 
   Durability cost of the power.
 
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
-
 * selectors
 
   * Type: Set&lt;String&gt;
 
   Selectors for this power.
 
-* conditions
+* triggers
 
-  * Type: Set&lt;String&gt;
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
 
-  Conditions of this power.
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

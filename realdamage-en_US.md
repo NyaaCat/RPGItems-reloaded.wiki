@@ -22,6 +22,19 @@ Do real damage to entity hit but won't kill it
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * **Required**
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
@@ -29,32 +42,19 @@ Do real damage to entity hit but won't kill it
 
   Durability cost of the power.
 
-* realDamage
-
-  * Type: double
-  * Default: 0.0
-
-  Damage of this power
-
-* cooldown
-
-  * Type: long
-  * **Required**
-
-  Cooldown of the power, in ticks.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
-
 * minDamage
 
   * Type: double
   * Default: 0.0
 
   Minimum damage to trigger
+
+* realDamage
+
+  * Type: double
+  * Default: 0.0
+
+  Damage of this power
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

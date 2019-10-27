@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+可用触发：`ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,13 +23,6 @@
 
 ## 属性
 
-* c
-
-  * 类型：int
-  * 默认：100
-
-  实体的最大数量。
-
 * cost
 
   * 类型：int
@@ -37,12 +30,12 @@
 
   技能的耐久消耗量。
 
-* display
+* c
 
-  * 类型：String
-  * **必填**
+  * 类型：int
+  * 默认：100
 
-  技能的提示文字。
+  实体的最大数量。
 
 * selfapplication
 
@@ -50,6 +43,13 @@
   * 默认：false
 
   是否应用于触发的玩家。
+
+* display
+
+  * 类型：String
+  * **必填**
+
+  技能的提示文字。
 
 * facing
 
@@ -64,12 +64,11 @@
 
   执行指令所需的临时权限
 
-* type
+* selectors
 
-  * 类型：String
-  * 默认：entity
+  * 类型：Set&lt;String&gt;
 
-  实体的类型
+  应用到本技能的选择器。
 
 * triggers
 
@@ -78,11 +77,12 @@
 
   技能的触发。
 
-* selectors
+* type
 
-  * 类型：Set&lt;String&gt;
+  * 类型：String
+  * 默认：entity
 
-  应用到本技能的选择器。
+  实体的类型
 
 * command
 
@@ -90,6 +90,13 @@
   * **必填**
 
   要执行的命令
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * r
 
@@ -107,7 +114,7 @@
 
 * cooldown
 
-  * 类型：long
+  * 类型：int
   * **必填**
 
   技能的冷却时间，以游戏刻为单位。

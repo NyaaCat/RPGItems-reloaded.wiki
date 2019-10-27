@@ -29,6 +29,12 @@ Do more damage when sprinting
 
   Maximum damage done by this power
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * percentage
 
   * Type: int
@@ -36,18 +42,19 @@ Do more damage when sprinting
 
   Damage increase in percentage when sprinting
 
+* setBaseDamage
+
+  * Type: boolean
+  * Default: false
+
+  MISSING_LANG<message.power.no_description>
+
 * speedPercentage
 
   * Type: int
   * Default: 20
 
   Damage increase in percentage when faster than default
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -22,19 +22,18 @@ Increase damage when headshot
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * cost
 
   * Type: int
   * Default: 0
 
   Durability cost of the power.
-
-* particleEnemy
-
-  * Type: boolean
-  * Default: true
-
-  Whether to show particle at enemy location
 
 * factor
 
@@ -43,18 +42,26 @@ Increase damage when headshot
 
   Factor of headshot damage. E.g. deals (damage * factor) damage
 
+* particleEnemy
+
+  * Type: boolean
+  * Default: true
+
+  Whether to show particle at enemy location
+
+* setBaseDamage
+
+  * Type: boolean
+  * Default: false
+
+  Whether to set event base damage to final damage to allow stacking of damage power.
+
 * soundEnemy
 
   * Type: boolean
   * Default: false
 
   Whether to play sound at enemy location
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 * soundSelf
 

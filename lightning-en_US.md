@@ -30,6 +30,12 @@ Strike the hit target with lightning
 
   Chance of triggering this power, 1/n
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * cost
 
   * Type: int
@@ -43,12 +49,6 @@ Strike the hit target with lightning
   * Default: HIT,PROJECTILE_HIT
 
   Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

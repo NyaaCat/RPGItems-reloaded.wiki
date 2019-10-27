@@ -22,13 +22,6 @@
 
 ## 属性
 
-* chance
-
-  * 类型：int
-  * 默认：20
-
-  触发几率， 1/n
-
 * cost
 
   * 类型：int
@@ -36,12 +29,19 @@
 
   技能的耐久消耗量。
 
-* power
+* chance
+
+  * 类型：int
+  * 默认：20
+
+  触发几率， 1/n
+
+* knockUpPower
 
   * 类型：double
   * 默认：2.0
 
-  击飞的力度
+  MISSING_LANG<message.power.no_description>
 
 * conditions
 

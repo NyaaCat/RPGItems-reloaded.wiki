@@ -12,7 +12,11 @@
 
 ## 技能
 
-[技能列表](./powers-zh_CN)
+* [技能列表](./power-zh_CN)
+* [触发列表](./trigger-zh_CN)
+* [标记列表](./marker-zh_CN)
+* [条件列表](./condition-zh_CN)
+* [修改器列表](./modifier-zh_CN)
 
 ## 教程
 
@@ -45,7 +49,11 @@
 
 ## Powers
 
-[List of powers](./powers-en_US)
+* [List of powers](./power-en_US)
+* [List of triggers](./trigger-en_US)
+* [List of markers](./marker-en_US)
+* [List of conditions](./condition-en_US)
+* [List of modifiers](./modifier-en_US)
 
 ## Tutorial
 

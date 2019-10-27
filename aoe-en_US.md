@@ -10,7 +10,7 @@ Full Name: `rpgitems:aoe`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,67 +22,6 @@ Apply effect to entities in range. PowerSelector is applicable.
 <!-- endCustomDescription -->
 
 ## Properties
-
-* cost
-
-  * Type: int
-  * Default: 0
-
-  Durability cost of the power.
-
-* selfapplication
-
-  * Type: boolean
-  * Default: true
-
-  Whether to apply effect on triggering player.
-
-* range
-
-  * Type: int
-  * **Required**
-
-  Effective range in blocks.
-
-* type
-
-  * Type: PotionEffectType
-  * **Required**
-
-  Type of applied effect.
-
-* triggers
-
-  * Type: Set&lt;Trigger&gt;
-  * Default: RIGHT_CLICK
-
-  Triggers of this power.
-
-* selectors
-
-  * Type: Set&lt;String&gt;
-
-  Selectors for this power.
-
-* duration
-
-  * Type: int
-  * **Required**
-
-  Duration of applied effect, in ticks.
-
-* cooldown
-
-  * Type: long
-  * **Required**
-
-  Cooldown of the power, in ticks.
-
-* name
-
-  * Type: String
-
-  Display text of the power.
 
 * amplifier
 
@@ -96,6 +35,67 @@ Apply effect to entities in range. PowerSelector is applicable.
   * Type: Set&lt;String&gt;
 
   Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * **Required**
+
+  Cooldown of the power, in ticks.
+
+* cost
+
+  * Type: int
+  * Default: 0
+
+  Durability cost of the power.
+
+* display
+
+  * Type: String
+
+  Display text of this power.
+
+* duration
+
+  * Type: int
+  * **Required**
+
+  Duration of applied effect, in ticks.
+
+* range
+
+  * Type: int
+  * **Required**
+
+  Effective range in blocks.
+
+* selectors
+
+  * Type: Set&lt;String&gt;
+
+  Selectors for this power.
+
+* selfapplication
+
+  * Type: boolean
+  * Default: true
+
+  Whether to apply effect on triggering player.
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
+
+  Triggers of this power.
+
+* type
+
+  * Type: PotionEffectType
+  * **Required**
+
+  Type of applied effect.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

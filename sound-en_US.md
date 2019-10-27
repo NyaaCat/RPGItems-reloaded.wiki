@@ -10,7 +10,7 @@ Full Name: `rpgitems:sound`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,12 +23,18 @@ Play a sound
 
 ## Properties
 
-* volume
+* conditions
 
-  * Type: float
-  * Default: 1.0
+  * Type: Set&lt;String&gt;
 
-  Volume of sound
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -37,25 +43,12 @@ Play a sound
 
   Durability cost of the power.
 
-* sound
-
-  * Type: String
-
-  Sound to be played
-
 * display
 
   * Type: String
   * Default: Plays sound
 
   Display text of this power.
-
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
 
 * pitch
 
@@ -64,6 +57,19 @@ Play a sound
 
   Pitch of sound
 
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
+* sound
+
+  * Type: String
+
+  Sound to be played
+
 * triggers
 
   * Type: Set&lt;Trigger&gt;
@@ -71,11 +77,12 @@ Play a sound
 
   Triggers of this power.
 
-* conditions
+* volume
 
-  * Type: Set&lt;String&gt;
+  * Type: float
+  * Default: 1.0
 
-  Conditions of this power.
+  Volume of sound
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

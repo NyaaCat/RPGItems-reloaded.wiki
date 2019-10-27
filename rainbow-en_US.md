@@ -9,7 +9,8 @@ Full Name: `rpgitems:rainbow`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `RIGHT_CLICK`.
+Default Trigger: `RIGHT_CLICK`.  
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,12 +23,18 @@ Fire blocks of coloured wool
 
 ## Properties
 
-* isFire
+* conditions
 
-  * Type: boolean
-  * Default: false
+  * Type: Set&lt;String&gt;
 
-  Whether launch fire instead of wool
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -36,13 +43,6 @@ Fire blocks of coloured wool
 
   Durability cost of the power.
 
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
-
 * count
 
   * Type: int
@@ -50,11 +50,19 @@ Fire blocks of coloured wool
 
   Count of blocks
 
-* conditions
+* isFire
 
-  * Type: Set&lt;String&gt;
+  * Type: boolean
+  * Default: false
 
-  Conditions of this power.
+  Whether launch fire instead of wool
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
+
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

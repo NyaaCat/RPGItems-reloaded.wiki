@@ -10,7 +10,7 @@ Full Name: `rpgitems:commandhit`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `HIT`.  
-All available Trigger: `ATTACHMENT`, `HIT`, `HURT`, `LEFT_CLICK`, `LIVINGENTITY`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `HIT`, `LIVINGENTITY`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +22,25 @@ Run a command when hits someting.
 <!-- endCustomDescription -->
 
 ## Properties
+
+* command
+
+  * Type: String
+
+  Command to be executed
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * **Required**
+
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -37,12 +56,12 @@ Run a command when hits someting.
 
   Display text of this power.
 
-* cooldown
+* minDamage
 
-  * Type: long
-  * **Required**
+  * Type: double
+  * Default: 0.0
 
-  Cooldown of the power, in ticks.
+  Minimum damage to trigger
 
 * permission
 
@@ -50,31 +69,19 @@ Run a command when hits someting.
 
   Permission that will be given to user executing command
 
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
 * triggers
 
   * Type: Set&lt;Trigger&gt;
   * Default: HIT
 
   Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
-
-* command
-
-  * Type: String
-
-  Command to be executed
-
-* minDamage
-
-  * Type: double
-  * Default: 0.0
-
-  Minimum damage to trigger
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

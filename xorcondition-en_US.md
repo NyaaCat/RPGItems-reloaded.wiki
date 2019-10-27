@@ -22,19 +22,30 @@ Condition that xor all its Conditions
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* displayText
+
+  * Type: String
+
+  Display text of this power.
+
+* id
+
+  * Type: String
+
+  ID of this condition/selector.
+
 * init
 
   * Type: boolean
   * Default: false
 
   Init value
-
-* isStatic
-
-  * Type: boolean
-  * Default: true
-
-  Whether only check this condition once.
 
 * isCritical
 
@@ -43,17 +54,12 @@ Condition that xor all its Conditions
 
   Whether abort current trigger if this condition fails.
 
-* id
+* isStatic
 
-  * Type: String
+  * Type: boolean
+  * Default: true
 
-  ID of this condition/selector.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
+  Whether only check this condition once.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -22,30 +22,17 @@ Condition that requires player wear some item
 
 ## Properties
 
-* slots
+* displayText
 
-  * Type: Set&lt;EquipmentSlot&gt;
+  * Type: String
 
-  Equipment slots
+  Display text of this power.
 
-* itemStack
+* id
 
-  * Type: ItemStack
+  * Type: String
 
-  Item that player should wears
-
-* material
-
-  * Type: Material
-
-  Material that player should wears
-
-* matchAllSlot
-
-  * Type: boolean
-  * Default: false
-
-  Whether to require all slot to match
+  ID of this condition/selector.
 
 * isCritical
 
@@ -54,17 +41,36 @@ Condition that requires player wear some item
 
   Whether abort current trigger if this condition fails.
 
-* id
+* itemStack
 
-  * Type: String
+  * Type: ItemStack
 
-  ID of this condition/selector.
+  Item that player should wears
+
+* matchAllSlot
+
+  * Type: boolean
+  * Default: false
+
+  Whether to require all slot to match
+
+* material
+
+  * Type: Material
+
+  Material that player should wears
 
 * rpgitem
 
   * Type: String
 
   RPGItem that player should wears
+
+* slots
+
+  * Type: Set&lt;EquipmentSlot&gt;
+
+  Equipment slots
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

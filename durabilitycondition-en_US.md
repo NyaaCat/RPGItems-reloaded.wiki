@@ -22,26 +22,11 @@ Condition that requires item's durability in a range
 
 ## Properties
 
-* isStatic
+* displayText
 
-  * Type: boolean
-  * Default: false
+  * Type: String
 
-  Whether only check this condition once.
-
-* durabilityMin
-
-  * Type: int
-  * Default: -2147483648
-
-  Durability should great than durabilityMin
-
-* isCritical
-
-  * Type: boolean
-  * Default: false
-
-  Whether abort current trigger if this condition fails.
+  Display text of this power.
 
 * durabilityMax
 
@@ -50,11 +35,32 @@ Condition that requires item's durability in a range
 
   Durability should less than durabilityMax
 
+* durabilityMin
+
+  * Type: int
+  * Default: -2147483648
+
+  Durability should great than durabilityMin
+
 * id
 
   * Type: String
 
   ID of this condition/selector.
+
+* isCritical
+
+  * Type: boolean
+  * Default: false
+
+  Whether abort current trigger if this condition fails.
+
+* isStatic
+
+  * Type: boolean
+  * Default: false
+
+  Whether only check this condition once.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

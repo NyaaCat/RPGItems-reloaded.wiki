@@ -9,7 +9,8 @@
 
 来源插件：`RPGItems`
 
-触发：`ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+默认触发：`RIGHT_CLICK`。  
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -36,6 +37,13 @@
 
   尘埃粒子效果的大小
 
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
+
+  技能的触发。
+
 * particleCount
 
   * 类型：int
@@ -49,6 +57,13 @@
   * 默认：0.0
 
   X 偏移
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * offsetZ
 
@@ -77,13 +92,6 @@
 
   尘埃粒子效果的颜色
 
-* effect
-
-  * 类型：Effect
-  * 默认：MOBSPAWNER_FLAMES
-
-  视觉效果
-
 * extra
 
   * 类型：double
@@ -91,11 +99,19 @@
 
   附加数据
 
-* particle
+* effect
 
-  * 类型：Particle
+  * 类型：Effect
+  * 默认：MOBSPAWNER_FLAMES
 
-  粒子效果
+  视觉效果
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
 
 * force
 
@@ -103,6 +119,12 @@
   * 默认：false
 
   强制显示粒子
+
+* particle
+
+  * 类型：Particle
+
+  粒子效果
 
 * conditions
 

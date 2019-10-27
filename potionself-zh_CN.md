@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `HIT`, `HIT_TAKEN`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -30,6 +30,13 @@
 
   持续时间，游戏刻
 
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
+
 * cost
 
   * 类型：int
@@ -37,9 +44,16 @@
 
   技能的耐久消耗量。
 
+* clear
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
 * cooldown
 
-  * 类型：long
+  * 类型：int
   * **必填**
 
   技能的冷却时间，以游戏刻为单位。
@@ -51,12 +65,11 @@
 
   效果倍率
 
-* type
+* conditions
 
-  * 类型：PotionEffectType
-  * 默认：HEAL
+  * 类型：Set&lt;String&gt;
 
-  状态效果
+  技能的条件。
 
 * triggers
 
@@ -65,11 +78,12 @@
 
   技能的触发。
 
-* conditions
+* type
 
-  * 类型：Set&lt;String&gt;
+  * 类型：PotionEffectType
+  * 默认：HEAL
 
-  技能的条件。
+  状态效果
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

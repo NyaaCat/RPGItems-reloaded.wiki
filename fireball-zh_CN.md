@@ -32,10 +32,16 @@
 
 * cooldown
 
-  * 类型：long
-  * 默认：20
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
 
 * triggers
 
@@ -43,12 +49,6 @@
   * 默认：RIGHT_CLICK
 
   技能的触发。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

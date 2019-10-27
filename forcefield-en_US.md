@@ -9,7 +9,8 @@ Full Name: `rpgitems:forcefield`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `RIGHT_CLICK`.
+Default Trigger: `RIGHT_CLICK`.  
+All available Trigger: `ATTACHMENT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,12 +23,18 @@ Creates a force field around the player
 
 ## Properties
 
-* cost
+* base
 
   * Type: int
-  * Default: 0
+  * **Required**
 
-  Durability cost of the power.
+  Base of force field
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
 
 * cooldown
 
@@ -36,25 +43,12 @@ Creates a force field around the player
 
   Cooldown of the power, in ticks.
 
-* radius
+* cost
 
   * Type: int
-  * **Required**
+  * Default: 0
 
-  Radius of force field
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
-
-* ttl
-
-  * Type: int
-  * Default: 100
-
-  Time to live
+  Durability cost of the power.
 
 * height
 
@@ -63,12 +57,33 @@ Creates a force field around the player
 
   Height of force field
 
-* base
+* radius
 
   * Type: int
   * **Required**
 
-  Base of force field
+  Radius of force field
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
+
+  Triggers of this power.
+
+* ttl
+
+  * Type: int
+  * Default: 100
+
+  Time to live
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

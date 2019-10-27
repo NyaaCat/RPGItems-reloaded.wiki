@@ -9,7 +9,8 @@ Full Name: `rpgitems:particletick`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `TICK`.
+Default Trigger: `TICK`.  
+All available Trigger: `ATTACHMENT`, `OFFHAND_CLICK`, `SNEAK`, `SNEAKING`, `SPRINT`, `TICK`, `TICK_OFFHAND`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +23,19 @@ Spawn some particles around the user when equipped
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
@@ -29,53 +43,19 @@ Spawn some particles around the user when equipped
 
   Durability cost of the power.
 
-* dustSize
-
-  * Type: double
-  * Default: 0.0
-
-  Size of dust particle
-
-* particleCount
-
-  * Type: int
-  * Default: 1
-
-  Count of particle
-
-* offsetX
-
-  * Type: double
-  * Default: 0.0
-
-  Offset X
-
-* offsetZ
-
-  * Type: double
-  * Default: 0.0
-
-  Offset Z
-
-* offsetY
-
-  * Type: double
-  * Default: 0.0
-
-  Offset Y
-
-* material
-
-  * Type: Material
-
-  Material of dust particle
-
 * dustColor
 
   * Type: int
   * Default: 0
 
   Color of dust particle
+
+* dustSize
+
+  * Type: double
+  * Default: 0.0
+
+  Size of dust particle
 
 * effect
 
@@ -91,19 +71,6 @@ Spawn some particles around the user when equipped
 
   Extra data
 
-* interval
-
-  * Type: int
-  * Default: 15
-
-  Interval of particle effect
-
-* particle
-
-  * Type: Particle
-
-  Name of particle effect
-
 * force
 
   * Type: boolean
@@ -111,11 +78,66 @@ Spawn some particles around the user when equipped
 
   Force show particle
 
-* conditions
+* interval
 
-  * Type: Set&lt;String&gt;
+  * Type: int
+  * Default: 15
 
-  Conditions of this power.
+  Interval of particle effect
+
+* material
+
+  * Type: Material
+
+  Material of dust particle
+
+* offsetX
+
+  * Type: double
+  * Default: 0.0
+
+  Offset X
+
+* offsetY
+
+  * Type: double
+  * Default: 0.0
+
+  Offset Y
+
+* offsetZ
+
+  * Type: double
+  * Default: 0.0
+
+  Offset Z
+
+* particle
+
+  * Type: Particle
+
+  Name of particle effect
+
+* particleCount
+
+  * Type: int
+  * Default: 1
+
+  Count of particle
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: TICK
+
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

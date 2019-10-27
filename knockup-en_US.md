@@ -29,6 +29,12 @@ Send the hit target flying
 
   Chance of triggering this power, 1/n
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * cost
 
   * Type: int
@@ -36,18 +42,12 @@ Send the hit target flying
 
   Durability cost of the power.
 
-* power
+* knockUpPower
 
   * Type: double
   * Default: 2.0
 
-  Power of knock up
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
+  MISSING_LANG<message.power.no_description>
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

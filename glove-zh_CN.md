@@ -38,7 +38,7 @@
 
 * cooldown
 
-  * 类型：long
+  * 类型：int
   * 默认：20
 
   技能的冷却时间，以游戏刻为单位。
@@ -50,17 +50,17 @@
 
   最大距离
 
-* selectors
-
-  * 类型：Set&lt;String&gt;
-
-  应用到本技能的选择器。
-
 * conditions
 
   * 类型：Set&lt;String&gt;
 
   技能的条件。
+
+* selectors
+
+  * 类型：Set&lt;String&gt;
+
+  应用到本技能的选择器。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

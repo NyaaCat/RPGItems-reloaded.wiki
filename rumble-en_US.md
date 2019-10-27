@@ -9,7 +9,8 @@ Full Name: `rpgitems:rumble`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `RIGHT_CLICK`.
+Default Trigger: `RIGHT_CLICK`.  
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +23,19 @@ Sends a shockwave through the ground and sends any hit entities flying
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * **Required**
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
@@ -29,19 +43,19 @@ Sends a shockwave through the ground and sends any hit entities flying
 
   Durability cost of the power.
 
+* damage
+
+  * Type: double
+  * Default: 0.0
+
+  MISSING_LANG<message.power.no_description>
+
 * distance
 
   * Type: int
   * Default: 15
 
   Maximum distance of rumble
-
-* cooldown
-
-  * Type: long
-  * **Required**
-
-  Cooldown of the power, in ticks.
 
 * power
 
@@ -56,11 +70,12 @@ Sends a shockwave through the ground and sends any hit entities flying
 
   Selectors for this power.
 
-* conditions
+* triggers
 
-  * Type: Set&lt;String&gt;
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
 
-  Conditions of this power.
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

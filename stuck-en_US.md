@@ -10,7 +10,7 @@ Full Name: `rpgitems:stuck`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `HIT`.  
-All available Trigger: `HIT`, `RIGHT_CLICK`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -30,53 +30,25 @@ Make target stuck
 
   Chance of triggering this power, 1/n
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
   * Default: 0
 
   Cost of this power (hit)
-
-* range
-
-  * Type: int
-  * Default: 10
-
-  Range of AOE
-
-* facing
-
-  * Type: double
-  * Default: 30.0
-
-  Maximum effective view angle in degrees
-
-* costPerEntity
-
-  * Type: int
-  * Default: 0
-
-  Cost of this power (right click per entity)
-
-* triggers
-
-  * Type: Set&lt;Trigger&gt;
-  * Default: HIT
-
-  Triggers of this power.
-
-* selectors
-
-  * Type: Set&lt;String&gt;
-
-  Selectors for this power.
-
-* duration
-
-  * Type: int
-  * Default: 100
-
-  Duration of this power in tick
 
 * costAoe
 
@@ -85,18 +57,53 @@ Make target stuck
 
   Cost of this power (right click)
 
-* cooldown
+* costPerEntity
 
-  * Type: long
-  * Default: 200
+  * Type: int
+  * Default: 0
 
-  Cooldown of the power, in ticks.
+  Cost of this power (right click per entity)
 
-* conditions
+* duration
+
+  * Type: int
+  * Default: 100
+
+  Duration of this power in tick
+
+* facing
+
+  * Type: double
+  * Default: 30.0
+
+  Maximum effective view angle in degrees
+
+* range
+
+  * Type: int
+  * Default: 10
+
+  Range of AOE
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
+* selectors
 
   * Type: Set&lt;String&gt;
 
-  Conditions of this power.
+  Selectors for this power.
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: HIT
+
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

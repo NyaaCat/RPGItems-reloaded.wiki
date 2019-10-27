@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +22,13 @@
 <!-- endCustomDescription -->
 
 ## 属性
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * cost
 
@@ -37,13 +44,6 @@
 
   实体名称
 
-* display
-
-  * 类型：String
-  * **必填**
-
-  技能的提示文字。
-
 * isPersistent
 
   * 类型：boolean
@@ -51,12 +51,25 @@
 
   实体是否保留在世界存档
 
+* display
+
+  * 类型：String
+  * **必填**
+
+  技能的提示文字。
+
 * cooldown
 
-  * 类型：long
+  * 类型：int
   * **必填**
 
   技能的冷却时间，以游戏刻为单位。
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
 
 * triggers
 
@@ -65,11 +78,11 @@
 
   技能的触发。
 
-* conditions
+* entityData
 
-  * 类型：Set&lt;String&gt;
+  * 类型：String
 
-  技能的条件。
+  实体 NBT 数据
 
 * speed
 
@@ -77,12 +90,6 @@
   * **必填**
 
   投掷速度
-
-* entityData
-
-  * 类型：String
-
-  实体 NBT 数据
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

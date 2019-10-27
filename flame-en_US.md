@@ -22,13 +22,6 @@ Set the target on fire on hit
 
 ## Properties
 
-* cost
-
-  * Type: int
-  * Default: 0
-
-  Durability cost of the power.
-
 * burntime
 
   * Type: int
@@ -41,6 +34,13 @@ Set the target on fire on hit
   * Type: Set&lt;String&gt;
 
   Conditions of this power.
+
+* cost
+
+  * Type: int
+  * Default: 0
+
+  Durability cost of the power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

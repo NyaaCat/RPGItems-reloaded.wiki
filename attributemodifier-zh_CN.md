@@ -36,12 +36,12 @@
 
   属性名称
 
-* attribute
+* uuidMost
 
-  * 类型：Attribute
-  * **必填**
+  * 类型：int
+  * 默认：465061970
 
-  属性
+  UUID 前半部分
 
 * slot
 
@@ -49,12 +49,12 @@
 
   物品栏位
 
-* uuidMost
+* attribute
 
-  * 类型：int
-  * 默认：-1562882519
+  * 类型：Attribute
+  * **必填**
 
-  UUID 前半部分
+  属性
 
 * operation
 
@@ -66,7 +66,7 @@
 * uuidLeast
 
   * 类型：int
-  * 默认：-1935899162
+  * 默认：-1024844222
 
   UUID 后半部分
 

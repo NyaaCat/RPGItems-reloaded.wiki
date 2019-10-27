@@ -22,12 +22,23 @@ Condition that requires at least one of its Conditions are met
 
 ## Properties
 
-* isStatic
+* conditions
 
-  * Type: boolean
-  * Default: true
+  * Type: Set&lt;String&gt;
 
-  Whether only check this condition once.
+  Conditions of this power.
+
+* displayText
+
+  * Type: String
+
+  Display text of this power.
+
+* id
+
+  * Type: String
+
+  ID of this condition/selector.
 
 * isCritical
 
@@ -36,17 +47,12 @@ Condition that requires at least one of its Conditions are met
 
   Whether abort current trigger if this condition fails.
 
-* id
+* isStatic
 
-  * Type: String
+  * Type: boolean
+  * Default: true
 
-  ID of this condition/selector.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
+  Whether only check this condition once.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`RIGHT_CLICK`。  
-可用触发：`ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`, `TICK`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SNEAKING`, `SPRINT`, `TICK`, `TICK_OFFHAND`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -44,6 +44,12 @@
 
   最大速度。
 
+* selectors
+
+  * 类型：Set&lt;String&gt;
+
+  应用到本技能的选择器。
+
 * triggers
 
   * 类型：Set&lt;Trigger&gt;
@@ -51,11 +57,12 @@
 
   技能的触发。
 
-* selectors
+* attractPlayer
 
-  * 类型：Set&lt;String&gt;
+  * 类型：boolean
+  * 默认：false
 
-  应用到本技能的选择器。
+  是否允许吸引玩家。
 
 * duration
 
@@ -64,12 +71,12 @@
 
   主动触发的持续时间。
 
-* attractPlayer
+* requireHurtByEntity
 
   * 类型：boolean
-  * 默认：false
+  * 默认：true
 
-  是否允许吸引玩家。
+  MISSING_LANG<message.power.no_description>
 
 * attractingEntityTickCost
 
@@ -80,10 +87,16 @@
 
 * cooldown
 
-  * 类型：long
-  * 默认：20
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
 
 * radius
 
@@ -91,12 +104,6 @@
   * **必填**
 
   有效半径。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

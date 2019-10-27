@@ -22,18 +22,17 @@ Condition that add requirements of player's scoreboard
 
 ## Properties
 
-* score
+* displayText
 
   * Type: String
 
-  Selecting targets by score(s), `score_name:min,max another_score_name:min,max`
+  Display text of this power.
 
-* isStatic
+* id
 
-  * Type: boolean
-  * Default: false
+  * Type: String
 
-  Whether only check this condition once.
+  ID of this condition/selector.
 
 * isCritical
 
@@ -42,11 +41,18 @@ Condition that add requirements of player's scoreboard
 
   Whether abort current trigger if this condition fails.
 
-* id
+* isStatic
+
+  * Type: boolean
+  * Default: false
+
+  Whether only check this condition once.
+
+* score
 
   * Type: String
 
-  ID of this condition/selector.
+  Selecting targets by score(s), `score_name:min,max another_score_name:min,max`
 
 * tag
 

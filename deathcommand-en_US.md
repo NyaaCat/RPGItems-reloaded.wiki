@@ -29,6 +29,18 @@ With a 1/chance to kill the target then execute the command for count times
 
   Chance of triggering this power, 1/n
 
+* command
+
+  * Type: String
+
+  Command to be executed
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
 * cost
 
   * Type: int
@@ -42,18 +54,6 @@ With a 1/chance to kill the target then execute the command for count times
   * Default: 1
 
   Times to run the command
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
-
-* command
-
-  * Type: String
-
-  Command to be executed
 
 * desc
 

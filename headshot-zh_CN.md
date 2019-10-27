@@ -22,12 +22,12 @@
 
 ## 属性
 
-* cost
+* setBaseDamage
 
-  * 类型：int
-  * 默认：0
+  * 类型：boolean
+  * 默认：false
 
-  技能的耐久消耗量。
+  是否设为基础伤害（伤害增益可叠加）
 
 * particleEnemy
 
@@ -36,12 +36,18 @@
 
   是否显示被爆头粒子效果
 
-* factor
+* cost
 
-  * 类型：double
-  * 默认：1.5
+  * 类型：int
+  * 默认：0
 
-  伤害倍率。造成 factor * damage 伤害
+  技能的耐久消耗量。
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
 
 * soundEnemy
 
@@ -50,11 +56,12 @@
 
   是否显示被爆头粒子音效
 
-* conditions
+* factor
 
-  * 类型：Set&lt;String&gt;
+  * 类型：double
+  * 默认：1.5
 
-  技能的条件。
+  伤害倍率。造成 factor * damage 伤害
 
 * soundSelf
 

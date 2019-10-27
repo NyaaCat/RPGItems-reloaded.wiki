@@ -28,6 +28,13 @@ Cancel the damage delay (no-damage-tick)
 
   Conditions of this power.
 
+* immuneTime
+
+  * Type: int
+  * Default: 1
+
+  MISSING_LANG<message.power.no_description>
+
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->
 

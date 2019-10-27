@@ -22,6 +22,13 @@
 
 ## 属性
 
+* immuneTime
+
+  * 类型：int
+  * 默认：1
+
+  MISSING_LANG<message.power.no_description>
+
 * conditions
 
   * 类型：Set&lt;String&gt;

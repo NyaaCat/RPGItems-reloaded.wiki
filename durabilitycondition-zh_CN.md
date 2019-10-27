@@ -22,6 +22,12 @@
 
 ## 属性
 
+* displayText
+
+  * 类型：String
+
+  技能的提示文字。
+
 * isStatic
 
   * 类型：boolean
@@ -36,19 +42,19 @@
 
   耐久需大于该值
 
-* isCritical
-
-  * 类型：boolean
-  * 默认：false
-
-  条件失败时是否中止当前触发。
-
 * durabilityMax
 
   * 类型：int
   * 默认：2147483647
 
   耐久需小于该值
+
+* isCritical
+
+  * 类型：boolean
+  * 默认：false
+
+  条件失败时是否中止当前触发。
 
 * id
 

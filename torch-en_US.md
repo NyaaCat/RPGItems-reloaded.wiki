@@ -9,7 +9,8 @@ Full Name: `rpgitems:torch`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `RIGHT_CLICK`.
+Default Trigger: `RIGHT_CLICK`.  
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,6 +23,19 @@ Shoots torches to light up an area
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
@@ -29,18 +43,12 @@ Shoots torches to light up an area
 
   Durability cost of the power.
 
-* cooldown
+* triggers
 
-  * Type: long
-  * Default: 20
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
 
-  Cooldown of the power, in ticks.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -9,7 +9,8 @@
 
 来源插件：`RPGItems`
 
-触发：`RIGHT_CLICK`。
+默认触发：`RIGHT_CLICK`。  
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -31,8 +32,8 @@
 
 * cooldown
 
-  * 类型：long
-  * 默认：20
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
 
@@ -41,6 +42,13 @@
   * 类型：Set&lt;String&gt;
 
   技能的条件。
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
+
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

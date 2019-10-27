@@ -9,8 +9,8 @@ Full Name: `rpgitems:economy`
 
 Providing Plugin: `RPGItems`
 
-Default Trigger: `ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.  
-All available Trigger: `ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+Default Trigger: `RIGHT_CLICK`.  
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -30,26 +30,12 @@ Deposit to or withdraw from player
 
   Abort on failure
 
-* showFailMessage
+* amountToPlayer
 
-  * Type: boolean
-  * Default: false
+  * Type: double
+  * Default: 0.0
 
-  Show fail message from economy provider
-
-* cooldown
-
-  * Type: int
-  * Default: 20
-
-  Cooldown of the power, in ticks.
-
-* triggers
-
-  * Type: Set&lt;Trigger&gt;
-  * Default: ATTACHMENT,HIT,LEFT_CLICK,OFFHAND_CLICK,RIGHT_CLICK,SNEAK,SPRINT
-
-  Triggers of this power.
+  Amount of money will transfer to player (can be negative)
 
 * conditions
 
@@ -57,12 +43,33 @@ Deposit to or withdraw from player
 
   Conditions of this power.
 
-* amountToPlayer
+* cooldown
 
-  * Type: double
-  * Default: 0.0
+  * Type: int
+  * Default: 0
 
-  Amount of money will transfer to player (can be negative)
+  Cooldown of the power, in ticks.
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
+
+* showFailMessage
+
+  * Type: boolean
+  * Default: false
+
+  Show fail message from economy provider
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
+
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

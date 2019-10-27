@@ -29,13 +29,6 @@ Add Attribute Modifier
 
   Amount
 
-* name
-
-  * Type: String
-  * **Required**
-
-  Name
-
 * attribute
 
   * Type: Attribute
@@ -43,18 +36,12 @@ Add Attribute Modifier
 
   Attribute
 
-* slot
+* name
 
-  * Type: EquipmentSlot
+  * Type: String
+  * **Required**
 
-  Slot
-
-* uuidMost
-
-  * Type: int
-  * Default: -330084447
-
-  UUID most
+  Name
 
 * operation
 
@@ -63,12 +50,25 @@ Add Attribute Modifier
 
   Operation
 
+* slot
+
+  * Type: EquipmentSlot
+
+  Slot
+
 * uuidLeast
 
   * Type: int
-  * Default: -1913086061
+  * Default: 1895412290
 
   UUID least
+
+* uuidMost
+
+  * Type: int
+  * Default: -1560722303
+
+  UUID most
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

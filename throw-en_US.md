@@ -10,7 +10,7 @@ Full Name: `rpgitems:throw`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,19 +23,25 @@ Spawn and throw a entity
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * **Required**
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
   * Default: 0
 
   Durability cost of the power.
-
-* entityName
-
-  * Type: String
-  * **Required**
-
-  Name of entity thrown
 
 * display
 
@@ -44,6 +50,19 @@ Spawn and throw a entity
 
   Display text of this power.
 
+* entityData
+
+  * Type: String
+
+  NBT data of entity
+
+* entityName
+
+  * Type: String
+  * **Required**
+
+  Name of entity thrown
+
 * isPersistent
 
   * Type: boolean
@@ -51,25 +70,12 @@ Spawn and throw a entity
 
   Whether to make entity persistent
 
-* cooldown
+* requireHurtByEntity
 
-  * Type: long
-  * **Required**
+  * Type: boolean
+  * Default: true
 
-  Cooldown of the power, in ticks.
-
-* triggers
-
-  * Type: Set&lt;Trigger&gt;
-  * Default: RIGHT_CLICK
-
-  Triggers of this power.
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
+  Whether only run this power when hurt by entity.
 
 * speed
 
@@ -78,11 +84,12 @@ Spawn and throw a entity
 
   Speed of entity thrown
 
-* entityData
+* triggers
 
-  * Type: String
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
 
-  NBT data of entity
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

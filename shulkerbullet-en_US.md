@@ -9,7 +9,8 @@ Full Name: `rpgitems:shulkerbullet`
 
 Providing Plugin: `RPGItems`
 
-Trigger: `RIGHT_CLICK`.
+Default Trigger: `RIGHT_CLICK`.  
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -22,19 +23,25 @@ Launches shulker bullet when right clicked, target nearest entity in front of pl
 
 ## Properties
 
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * Default: 0
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
   * Default: 0
 
   Durability cost of the power.
-
-* cooldown
-
-  * Type: long
-  * Default: 20
-
-  Cooldown of the power, in ticks.
 
 * range
 
@@ -49,11 +56,12 @@ Launches shulker bullet when right clicked, target nearest entity in front of pl
 
   Selectors for this power.
 
-* conditions
+* triggers
 
-  * Type: Set&lt;String&gt;
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
 
-  Conditions of this power.
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

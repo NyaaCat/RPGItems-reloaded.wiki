@@ -10,7 +10,7 @@ Full Name: `rpgitems:attachments`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SNEAKING`, `SPRINT`, `TICK`, `TICK_OFFHAND`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,17 +23,29 @@ Can use other RPGItems as attachments. Firing this power will trigger ATTACHMENT
 
 ## Properties
 
+* allowedInvSlots
+
+  * Type: List&lt;Integer&gt;
+
+  allowed inventory slot number. -1 to disable inventory
+
+* allowedItems
+
+  * Type: Set&lt;String&gt;
+
+  RPGItems/Groups' id or name that are leagal attachment for this item
+
 * allowedSlots
 
   * Type: List&lt;EquipmentSlot&gt;
 
   allowed equipment slot
 
-* allowedInvSlots
+* conditions
 
-  * Type: List&lt;Integer&gt;
+  * Type: Set&lt;String&gt;
 
-  allowed inventory slot number. -1 to disable inventory
+  Conditions of this power.
 
 * limit
 
@@ -42,18 +54,12 @@ Can use other RPGItems as attachments. Firing this power will trigger ATTACHMENT
 
   maximum number of attachments
 
-* allowedItems
+* requireHurtByEntity
 
-  * Type: Set&lt;String&gt;
+  * Type: boolean
+  * Default: true
 
-  RPGItems/Groups' id or name that are leagal attachment for this item
-
-* triggers
-
-  * Type: Set&lt;Trigger&gt;
-  * Default: RIGHT_CLICK
-
-  Triggers of this power.
+  Whether only run this power when hurt by entity.
 
 * selectors
 
@@ -61,11 +67,12 @@ Can use other RPGItems as attachments. Firing this power will trigger ATTACHMENT
 
   Selectors for this power.
 
-* conditions
+* triggers
 
-  * Type: Set&lt;String&gt;
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
 
-  Conditions of this power.
+  Triggers of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

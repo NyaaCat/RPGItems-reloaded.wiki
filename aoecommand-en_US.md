@@ -10,7 +10,7 @@ Full Name: `rpgitems:aoecommand`
 Providing Plugin: `RPGItems`
 
 Default Trigger: `RIGHT_CLICK`.  
-All available Trigger: `ATTACHMENT`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
+All available Trigger: `ATTACHMENT`, `HIT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`.
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -30,6 +30,26 @@ Run command for entities in range. PowerSelector is applicable.
 
   Maximum count of entities.
 
+* command
+
+  * Type: String
+  * **Required**
+
+  Command to be executed
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
+
+  * Type: int
+  * **Required**
+
+  Cooldown of the power, in ticks.
+
 * cost
 
   * Type: int
@@ -44,59 +64,12 @@ Run command for entities in range. PowerSelector is applicable.
 
   Display text of this power.
 
-* selfapplication
-
-  * Type: boolean
-  * Default: false
-
-  Whether to apply command on triggering player.
-
 * facing
 
   * Type: double
   * Default: 30.0
 
   Maximum effective view angle in degrees.
-
-* permission
-
-  * Type: String
-
-  Permission that will be given to user executing command
-
-* type
-
-  * Type: String
-  * Default: entity
-
-  Type of entities
-
-* triggers
-
-  * Type: Set&lt;Trigger&gt;
-  * Default: RIGHT_CLICK
-
-  Triggers of this power.
-
-* selectors
-
-  * Type: Set&lt;String&gt;
-
-  Selectors for this power.
-
-* command
-
-  * Type: String
-  * **Required**
-
-  Command to be executed
-
-* r
-
-  * Type: int
-  * **Required**
-
-  Maximum range in blocks.
 
 * mustsee
 
@@ -105,12 +78,25 @@ Run command for entities in range. PowerSelector is applicable.
 
   Whether only apply to the entities within line of sight
 
-* cooldown
+* permission
 
-  * Type: long
+  * Type: String
+
+  Permission that will be given to user executing command
+
+* r
+
+  * Type: int
   * **Required**
 
-  Cooldown of the power, in ticks.
+  Maximum range in blocks.
+
+* requireHurtByEntity
+
+  * Type: boolean
+  * Default: true
+
+  Whether only run this power when hurt by entity.
 
 * rm
 
@@ -119,11 +105,32 @@ Run command for entities in range. PowerSelector is applicable.
 
   Minimum range in blocks.
 
-* conditions
+* selectors
 
   * Type: Set&lt;String&gt;
 
-  Conditions of this power.
+  Selectors for this power.
+
+* selfapplication
+
+  * Type: boolean
+  * Default: false
+
+  Whether to apply command on triggering player.
+
+* triggers
+
+  * Type: Set&lt;Trigger&gt;
+  * Default: RIGHT_CLICK
+
+  Triggers of this power.
+
+* type
+
+  * Type: String
+  * Default: entity
+
+  Type of entities
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

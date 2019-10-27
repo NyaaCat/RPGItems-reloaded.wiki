@@ -22,12 +22,25 @@ Fire an tipped arrow
 
 ## Properties
 
-* duration
+* amplifier
+
+  * Type: int
+  * Default: 1
+
+  Amplifier of potion effect
+
+* conditions
+
+  * Type: Set&lt;String&gt;
+
+  Conditions of this power.
+
+* cooldown
 
   * Type: int
   * **Required**
 
-  Duration of potion effect, in ticks
+  Cooldown of the power, in ticks.
 
 * cost
 
@@ -36,19 +49,12 @@ Fire an tipped arrow
 
   Durability cost of the power.
 
-* cooldown
-
-  * Type: long
-  * **Required**
-
-  Cooldown of the power, in ticks.
-
-* amplifier
+* duration
 
   * Type: int
-  * Default: 1
+  * **Required**
 
-  Amplifier of potion effect
+  Duration of potion effect, in ticks
 
 * type
 
@@ -56,12 +62,6 @@ Fire an tipped arrow
   * **Required**
 
   Type of potion effect
-
-* conditions
-
-  * Type: Set&lt;String&gt;
-
-  Conditions of this power.
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

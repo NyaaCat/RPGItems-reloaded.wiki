@@ -10,7 +10,7 @@
 来源插件：`RPGItems`
 
 默认触发：`HIT`。  
-可用触发：`HIT`, `RIGHT_CLICK`。
+可用触发：`ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `LEFT_CLICK`, `OFFHAND_CLICK`, `RIGHT_CLICK`, `SNEAK`, `SPRINT`。
 
 <!-- beginCustomHeader -->
 <!-- endCustomHeader -->
@@ -23,13 +23,6 @@
 
 ## 属性
 
-* chance
-
-  * 类型：int
-  * 默认：3
-
-  触发几率，1/n
-
 * cost
 
   * 类型：int
@@ -37,12 +30,12 @@
 
   击中实体定身的消耗
 
-* range
+* chance
 
   * 类型：int
-  * 默认：10
+  * 默认：3
 
-  范围定身的范围
+  触发几率，1/n
 
 * facing
 
@@ -51,12 +44,25 @@
 
   定身最大视角
 
+* range
+
+  * 类型：int
+  * 默认：10
+
+  范围定身的范围
+
 * costPerEntity
 
   * 类型：int
   * 默认：0
 
   范围定身每个实体的消耗
+
+* selectors
+
+  * 类型：Set&lt;String&gt;
+
+  应用到本技能的选择器。
 
 * triggers
 
@@ -65,18 +71,19 @@
 
   技能的触发。
 
-* selectors
-
-  * 类型：Set&lt;String&gt;
-
-  应用到本技能的选择器。
-
 * duration
 
   * 类型：int
   * 默认：100
 
   持续时间
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * costAoe
 
@@ -87,8 +94,8 @@
 
 * cooldown
 
-  * 类型：long
-  * 默认：200
+  * 类型：int
+  * 默认：0
 
   技能的冷却时间，以游戏刻为单位。
 
