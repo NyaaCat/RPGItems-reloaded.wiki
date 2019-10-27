@@ -22,19 +22,18 @@
 
 ## 属性
 
-* setBaseDamage
-
-  * 类型：boolean
-  * 默认：false
-
-  MISSING_LANG<message.power.no_description>
-
 * cap
 
   * 类型：double
   * 默认：300.0
 
   该技能所能造成的最高伤害值
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
 
 * percentage
 
@@ -43,11 +42,12 @@
 
   空中或飞行时造成伤害增加的百分比
 
-* conditions
+* setBaseDamage
 
-  * 类型：Set&lt;String&gt;
+  * 类型：boolean
+  * 默认：false
 
-  技能的条件。
+  MISSING_LANG<message.power.no_description>
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

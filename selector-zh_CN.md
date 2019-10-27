@@ -22,41 +22,17 @@
 
 ## 属性
 
-* display
-
-  * 类型：String
-
-  技能的提示文字。
-
 * count
 
   * 类型：Integer
 
   目标实体最大数量
 
-* team
+* display
 
   * 类型：String
 
-  计分板队伍，`MUST_ON,!MUST_NOT_ON`
-
-* type
-
-  * 类型：String
-
-  目标实体类型
-
-* score
-
-  * 类型：String
-
-  计分板分数范围，`score_name:min,max another_score_name:min,max`
-
-* r
-
-  * 类型：Integer
-
-  距基准位置最长距离
+  技能的提示文字。
 
 * dx
 
@@ -76,6 +52,48 @@
 
   距基准位置最大z轴偏移量
 
+* id
+
+  * 类型：String
+
+  选择器的 ID，应在物品上唯一
+
+* r
+
+  * 类型：Integer
+
+  距基准位置最长距离
+
+* rm
+
+  * 类型：Integer
+
+  距基准位置最短距离
+
+* score
+
+  * 类型：String
+
+  计分板分数范围，`score_name:min,max another_score_name:min,max`
+
+* tag
+
+  * 类型：String
+
+  计分板标签，`MUST_HAVE,!MUST_NOT_HAVE`
+
+* team
+
+  * 类型：String
+
+  计分板队伍，`MUST_ON,!MUST_NOT_ON`
+
+* type
+
+  * 类型：String
+
+  目标实体类型
+
 * x
 
   * 类型：String
@@ -93,24 +111,6 @@
   * 类型：String
 
   Z坐标基准位置，可用波浪线
-
-* tag
-
-  * 类型：String
-
-  计分板标签，`MUST_HAVE,!MUST_NOT_HAVE`
-
-* rm
-
-  * 类型：Integer
-
-  距基准位置最短距离
-
-* id
-
-  * 类型：String
-
-  选择器的 ID，应在物品上唯一
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

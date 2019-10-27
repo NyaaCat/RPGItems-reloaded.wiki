@@ -1,4 +1,4 @@
-# Power: MISSING_LANG<properties.beam.main_name>
+# Power: beam
 
 <!-- This file is generated ingame by `/rpgitem gen-wiki`. -->
 <!-- Please only edit between "beginCustomXXXX" and "endCustomXXXX".  -->
@@ -17,7 +17,7 @@ All available Trigger: `ATTACHMENT`, `BOW_SHOOT`, `HIT`, `HIT_TAKEN`, `HURT`, `L
 
 ## Description
 
-MISSING_LANG<properties.beam.main_description>
+Fires a beam, controlled by parameters.
 <!-- beginCustomDescription -->
 <!-- endCustomDescription -->
 
@@ -28,42 +28,42 @@ MISSING_LANG<properties.beam.main_description>
   * Type: int
   * Default: 1
 
-  MISSING_LANG<message.power.no_description>
+  Beam amount in each burst.
 
 * behavior
 
   * Type: Beam$Behavior
   * Default: PLAIN
 
-  MISSING_LANG<message.power.no_description>
+  Behavior of beam.
 
 * behaviorParam
 
   * Type: String
   * Default: {}
 
-  MISSING_LANG<message.power.no_description>
+  Parameters for 'behavior', formatted in JSON.
 
 * bounce
 
   * Type: int
   * Default: 0
 
-  MISSING_LANG<message.power.no_description>
+  Bounce times when beam hit a block.
 
 * burstCount
 
   * Type: int
   * Default: 1
 
-  MISSING_LANG<message.power.no_description>
+  Burst times.
 
 * burstInterval
 
   * Type: int
   * Default: 10
 
-  MISSING_LANG<message.power.no_description>
+  Interval between bursts.
 
 * conditions
 
@@ -76,7 +76,7 @@ MISSING_LANG<properties.beam.main_description>
   * Type: double
   * Default: 10.0
 
-  MISSING_LANG<message.power.no_description>
+  Fires at a random direction in cone.
 
 * cooldown
 
@@ -97,55 +97,55 @@ MISSING_LANG<properties.beam.main_description>
   * Type: double
   * Default: 20.0
 
-  MISSING_LANG<message.power.no_description>
+  Damage of beam.
 
 * extraData
 
   * Type: Object
 
-  MISSING_LANG<message.power.no_description>
+  Particle parameter (r,g,b,size), input null for empty.
 
 * gravity
 
   * Type: double
   * Default: 0.0
 
-  MISSING_LANG<message.power.no_description>
+  Gravity on beam, blocks/s^2. (disabled when homing starts)
 
 * hitSelfWhenBounced
 
   * Type: boolean
   * Default: false
 
-  MISSING_LANG<message.power.no_description>
+  Will beam hit yourself when it bounces back.
 
 * homing
 
   * Type: double
   * Default: 0.0
 
-  MISSING_LANG<message.power.no_description>
+  Turning radius during homing, 0 for not homing.
 
 * homingAngle
 
   * Type: double
   * Default: 30.0
 
-  MISSING_LANG<message.power.no_description>
+  Target locking cone angle.
 
 * homingMode
 
   * Type: Beam$HomingMode
   * Default: ONE_TARGET
 
-  MISSING_LANG<message.power.no_description>
+  Target select mode.
 
 * homingRange
 
   * Type: double
   * Default: 50.0
 
-  MISSING_LANG<message.power.no_description>
+  Target locing range.
 
 * homingTarget
 
@@ -159,63 +159,63 @@ MISSING_LANG<properties.beam.main_description>
   * Type: boolean
   * Default: true
 
-  MISSING_LANG<message.power.no_description>
+  Wheather a flying beam ignore solid blocks.
 
 * length
 
   * Type: int
   * Default: 10
 
-  MISSING_LANG<message.power.no_description>
+  Total length of this beam (beam ends when either length or ttl reached)
 
 * mode
 
   * Type: Beam$Mode
   * Default: BEAM
 
-  MISSING_LANG<message.power.no_description>
+  Spawning mode, Beam or Projectile.
 
 * offsetX
 
   * Type: double
   * Default: 0.0
 
-  MISSING_LANG<message.power.no_description>
+  X offset of particle.(increases hitbox)
 
 * offsetY
 
   * Type: double
   * Default: 0.0
 
-  MISSING_LANG<message.power.no_description>
+  Y offset of particle.(increases hitbox)
 
 * offsetZ
 
   * Type: double
   * Default: 0.0
 
-  MISSING_LANG<message.power.no_description>
+  Z offset of particle.(increases hitbox)
 
 * particle
 
   * Type: Particle
   * Default: LAVA
 
-  MISSING_LANG<message.power.no_description>
+  Particle type.
 
 * particleSpeed
 
   * Type: double
   * Default: 0.0
 
-  MISSING_LANG<message.power.no_description>
+  Particle parameter 'speed'.
 
 * pierce
 
   * Type: int
   * Default: 0
 
-  MISSING_LANG<message.power.no_description>
+  Numbers of Mob a beam can pierce throuth.
 
 * requireHurtByEntity
 
@@ -229,20 +229,20 @@ MISSING_LANG<properties.beam.main_description>
   * Type: double
   * Default: 2.0
 
-  MISSING_LANG<message.power.no_description>
+  Particle spawning times in a block, higher sPB increases particle density.
 
 * speed
 
   * Type: double
   * Default: 20.0
 
-  MISSING_LANG<message.power.no_description>
+  Fly speed.
 
 * speedBias
 
   * Type: String
 
-  MISSING_LANG<message.power.no_description>
+  Expression for calculating speed.
 
 * suppressMelee
 
@@ -256,7 +256,7 @@ MISSING_LANG<properties.beam.main_description>
   * Type: int
   * Default: 0
 
-  MISSING_LANG<message.power.no_description>
+  Ticks before homing starts.
 
 * triggers
 
@@ -270,7 +270,7 @@ MISSING_LANG<properties.beam.main_description>
   * Type: int
   * Default: 100
 
-  MISSING_LANG<message.power.no_description>
+  Times to live (beam ends when either length or ttl reached)
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

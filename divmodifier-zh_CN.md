@@ -29,12 +29,12 @@ MISSING_LANG<properties.divmodifier.main_description>
 
   修改器的目标物品。
 
-* value
+* targetPower
 
-  * 类型：double
-  * 默认：0.0
+  * 类型：String
+  * **必填**
 
-  MISSING_LANG<message.power.no_description>
+  修改器的目标技能。
 
 * targetProperty
 
@@ -42,12 +42,12 @@ MISSING_LANG<properties.divmodifier.main_description>
 
   修改器的目标属性。
 
-* targetPower
+* value
 
-  * 类型：String
-  * **必填**
+  * 类型：double
+  * 默认：0.0
 
-  修改器的目标技能。
+  MISSING_LANG<message.power.no_description>
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

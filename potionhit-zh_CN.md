@@ -22,19 +22,12 @@
 
 ## 属性
 
-* duration
+* amplifier
 
   * 类型：int
   * **必填**
 
-  持续时间，游戏刻
-
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
+  效果倍率
 
 * chance
 
@@ -43,18 +36,25 @@
 
   触发几率，1/n
 
-* amplifier
-
-  * 类型：int
-  * **必填**
-
-  效果倍率
-
 * conditions
 
   * 类型：Set&lt;String&gt;
 
   技能的条件。
+
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
+* duration
+
+  * 类型：int
+  * **必填**
+
+  持续时间，游戏刻
 
 * type
 

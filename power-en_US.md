@@ -14,8 +14,8 @@
   Can use other RPGItems as attachments. Firing this power will trigger ATTACHMENT trigger of attachments.
 * [Attract (rpgitems:attract)](./attract-en_US)
   Pull around mobs in to player
-* [MISSING_LANG<properties.beam.main_name> (rpgitems:beam)](./beam-en_US)
-  MISSING_LANG<properties.beam.main_description>
+* [beam (rpgitems:beam)](./beam-en_US)
+  Fires a beam, controlled by parameters.
 * [MISSING_LANG<properties.cancelbowarrow.main_name> (rpgitems:cancelbowarrow)](./cancelbowarrow-en_US)
   MISSING_LANG<properties.cancelbowarrow.main_description>
 * [Charge (rpgitems:charge)](./charge-en_US)

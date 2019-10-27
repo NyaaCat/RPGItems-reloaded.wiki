@@ -23,26 +23,11 @@
 
 ## 属性
 
-* damage
+* conditions
 
-  * 类型：double
-  * 默认：0.0
+  * 类型：Set&lt;String&gt;
 
-  MISSING_LANG<message.power.no_description>
-
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
-
-* distance
-
-  * 类型：int
-  * 默认：15
-
-  最大距离
+  技能的条件。
 
 * cooldown
 
@@ -51,18 +36,33 @@
 
   技能的冷却时间，以游戏刻为单位。
 
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
+* damage
+
+  * 类型：double
+  * 默认：0.0
+
+  MISSING_LANG<message.power.no_description>
+
+* distance
+
+  * 类型：int
+  * 默认：15
+
+  最大距离
+
 * power
 
   * 类型：int
   * **必填**
 
   击飞力度
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * selectors
 

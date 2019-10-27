@@ -23,19 +23,11 @@
 
 ## 属性
 
-* requireHurtByEntity
+* conditions
 
-  * 类型：boolean
-  * 默认：true
+  * 类型：Set&lt;String&gt;
 
-  MISSING_LANG<message.power.no_description>
-
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
+  技能的条件。
 
 * cooldown
 
@@ -44,11 +36,19 @@
 
   技能的冷却时间，以游戏刻为单位。
 
-* conditions
+* cost
 
-  * 类型：Set&lt;String&gt;
+  * 类型：int
+  * 默认：0
 
-  技能的条件。
+  技能的耐久消耗量。
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * triggers
 

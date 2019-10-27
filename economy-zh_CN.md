@@ -30,6 +30,26 @@
 
   失败时中止
 
+* amountToPlayer
+
+  * 类型：double
+  * 默认：0.0
+
+  向玩家支付的数量（可为负）
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
+
 * requireHurtByEntity
 
   * 类型：boolean
@@ -44,32 +64,12 @@
 
   失败时显示经济插件的消息
 
-* cooldown
-
-  * 类型：int
-  * 默认：0
-
-  技能的冷却时间，以游戏刻为单位。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
-
 * triggers
 
   * 类型：Set&lt;Trigger&gt;
   * 默认：RIGHT_CLICK
 
   技能的触发。
-
-* amountToPlayer
-
-  * 类型：double
-  * 默认：0.0
-
-  向玩家支付的数量（可为负）
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

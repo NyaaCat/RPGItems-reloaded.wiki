@@ -23,6 +23,40 @@
 
 ## 属性
 
+* amplifier
+
+  * 类型：int
+  * **必填**
+
+  效果倍率
+
+* clear
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * **必填**
+
+  技能的冷却时间，以游戏刻为单位。
+
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
 * duration
 
   * 类型：int
@@ -36,40 +70,6 @@
   * 默认：true
 
   MISSING_LANG<message.power.no_description>
-
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
-
-* clear
-
-  * 类型：boolean
-  * 默认：false
-
-  MISSING_LANG<message.power.no_description>
-
-* cooldown
-
-  * 类型：int
-  * **必填**
-
-  技能的冷却时间，以游戏刻为单位。
-
-* amplifier
-
-  * 类型：int
-  * **必填**
-
-  效果倍率
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * triggers
 

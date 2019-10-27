@@ -23,12 +23,11 @@
 
 ## 属性
 
-* cost
+* conditions
 
-  * 类型：int
-  * 默认：0
+  * 类型：Set&lt;String&gt;
 
-  技能的耐久消耗量。
+  技能的条件。
 
 * cooldown
 
@@ -37,18 +36,19 @@
 
   技能的冷却时间，以游戏刻为单位。
 
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
 * range
 
   * 类型：double
   * 默认：10.0
 
   索敌范围
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * selectors
 

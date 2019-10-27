@@ -28,30 +28,11 @@
 
   技能的提示文字。
 
-* itemStack
+* id
 
-  * 类型：ItemStack
+  * 类型：String
 
-  玩家需要装备的物品
-
-* slots
-
-  * 类型：Set&lt;EquipmentSlot&gt;
-
-  装备栏
-
-* material
-
-  * 类型：Material
-
-  玩家需要装备的材质
-
-* matchAllSlot
-
-  * 类型：boolean
-  * 默认：false
-
-  是否要求所有装备栏匹配
+  此条件/选择器的ID。
 
 * isCritical
 
@@ -60,17 +41,36 @@
 
   条件失败时是否中止当前触发。
 
-* id
+* itemStack
 
-  * 类型：String
+  * 类型：ItemStack
 
-  此条件/选择器的ID。
+  玩家需要装备的物品
+
+* matchAllSlot
+
+  * 类型：boolean
+  * 默认：false
+
+  是否要求所有装备栏匹配
+
+* material
+
+  * 类型：Material
+
+  玩家需要装备的材质
 
 * rpgitem
 
   * 类型：String
 
   玩家需要装备的 RPGItem
+
+* slots
+
+  * 类型：Set&lt;EquipmentSlot&gt;
+
+  装备栏
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

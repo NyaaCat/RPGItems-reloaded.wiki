@@ -22,6 +22,32 @@ MISSING_LANG<properties.enchantedhit.main_description>
 
 ## 属性
 
+* amountPerLevel
+
+  * 类型：double
+  * 默认：1.0
+
+  MISSING_LANG<message.power.no_description>
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* display
+
+  * 类型：String
+
+  技能的提示文字。
+
+* enchantmentType
+
+  * 类型：Enchantment
+  * 默认：minecraft:power
+
+  MISSING_LANG<message.power.no_description>
+
 * mode
 
   * 类型：EnchantedHit$Mode
@@ -35,32 +61,6 @@ MISSING_LANG<properties.enchantedhit.main_description>
   * 默认：false
 
   MISSING_LANG<message.power.no_description>
-
-* enchantmentType
-
-  * 类型：Enchantment
-  * 默认：minecraft:power
-
-  MISSING_LANG<message.power.no_description>
-
-* amountPerLevel
-
-  * 类型：double
-  * 默认：1.0
-
-  MISSING_LANG<message.power.no_description>
-
-* display
-
-  * 类型：String
-
-  技能的提示文字。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

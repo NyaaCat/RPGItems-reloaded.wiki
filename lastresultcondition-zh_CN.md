@@ -35,12 +35,11 @@
 
   是否在不存在上一个执行的技能时失败
 
-* okResults
+* id
 
-  * 类型：Set&lt;TriggerResult&gt;
-  * 默认：OK
+  * 类型：String
 
-  允许的结果
+  此条件/选择器的ID。
 
 * isCritical
 
@@ -49,11 +48,12 @@
 
   条件失败时是否中止当前触发。
 
-* id
+* okResults
 
-  * 类型：String
+  * 类型：Set&lt;TriggerResult&gt;
+  * 默认：OK
 
-  此条件/选择器的ID。
+  允许的结果
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

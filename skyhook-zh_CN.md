@@ -23,19 +23,11 @@
 
 ## 属性
 
-* cost
+* conditions
 
-  * 类型：int
-  * 默认：0
+  * 类型：Set&lt;String&gt;
 
-  技能的耐久消耗量。
-
-* railMaterial
-
-  * 类型：Material
-  * **必填**
-
-  可以钩的材质
+  技能的条件。
 
 * cooldown
 
@@ -44,6 +36,13 @@
 
   技能的冷却时间，以游戏刻为单位。
 
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
 * hookDistance
 
   * 类型：int
@@ -51,11 +50,19 @@
 
   可以钩的距离
 
-* conditions
+* hookingTickCost
 
-  * 类型：Set&lt;String&gt;
+  * 类型：int
+  * 默认：0
 
-  技能的条件。
+  钩子每 tick 的消耗
+
+* railMaterial
+
+  * 类型：Material
+  * **必填**
+
+  可以钩的材质
 
 * triggers
 
@@ -63,13 +70,6 @@
   * 默认：RIGHT_CLICK
 
   技能的触发。
-
-* hookingTickCost
-
-  * 类型：int
-  * 默认：0
-
-  钩子每 tick 的消耗
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

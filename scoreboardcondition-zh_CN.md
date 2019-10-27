@@ -28,18 +28,11 @@
 
   技能的提示文字。
 
-* score
+* id
 
   * 类型：String
 
-  计分板分数范围，`score_name:min,max another_score_name:min,max`
-
-* isStatic
-
-  * 类型：boolean
-  * 默认：false
-
-  是否仅在触发开始时测试条件。
+  此条件/选择器的ID。
 
 * isCritical
 
@@ -48,11 +41,18 @@
 
   条件失败时是否中止当前触发。
 
-* team
+* isStatic
+
+  * 类型：boolean
+  * 默认：false
+
+  是否仅在触发开始时测试条件。
+
+* score
 
   * 类型：String
 
-  计分板队伍，`MUST_ON,!MUST_NOT_ON`
+  计分板分数范围，`score_name:min,max another_score_name:min,max`
 
 * tag
 
@@ -60,11 +60,11 @@
 
   计分板标签，`MUST_HAVE,!MUST_NOT_HAVE`
 
-* id
+* team
 
   * 类型：String
 
-  此条件/选择器的ID。
+  计分板队伍，`MUST_ON,!MUST_NOT_ON`
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

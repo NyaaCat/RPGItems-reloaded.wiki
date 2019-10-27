@@ -22,19 +22,11 @@
 
 ## 属性
 
-* maxTicks
+* conditions
 
-  * 类型：int
-  * 默认：200
+  * 类型：Set&lt;String&gt;
 
-  捕获的最长时间
-
-* throwSpeed
-
-  * 类型：double
-  * 默认：0.0
-
-  捕获结束后实体投掷速度
+  技能的条件。
 
 * cooldown
 
@@ -50,17 +42,25 @@
 
   最大距离
 
-* conditions
+* maxTicks
 
-  * 类型：Set&lt;String&gt;
+  * 类型：int
+  * 默认：200
 
-  技能的条件。
+  捕获的最长时间
 
 * selectors
 
   * 类型：Set&lt;String&gt;
 
   应用到本技能的选择器。
+
+* throwSpeed
+
+  * 类型：double
+  * 默认：0.0
+
+  捕获结束后实体投掷速度
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

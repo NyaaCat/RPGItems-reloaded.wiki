@@ -22,12 +22,18 @@
 
 ## 属性
 
-* maxTicks
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
 
   * 类型：int
-  * 默认：200
+  * 默认：0
 
-  最大追踪时间，游戏刻
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -35,6 +41,13 @@
   * 默认：0
 
   技能的耐久消耗量。
+
+* delay
+
+  * 类型：int
+  * 默认：0
+
+  MISSING_LANG<message.power.no_description>
 
 * distance
 
@@ -57,18 +70,18 @@
 
   初速度倍率
 
+* maxTicks
+
+  * 类型：int
+  * 默认：200
+
+  最大追踪时间，游戏刻
+
 * selectors
 
   * 类型：Set&lt;String&gt;
 
   应用到本技能的选择器。
-
-* delay
-
-  * 类型：int
-  * 默认：0
-
-  MISSING_LANG<message.power.no_description>
 
 * velFactor
 
@@ -77,25 +90,12 @@
 
   每刻速度改变倍率
 
-* cooldown
-
-  * 类型：int
-  * 默认：0
-
-  技能的冷却时间，以游戏刻为单位。
-
 * viewAngle
 
   * 类型：double
   * 默认：30.0
 
   最大索敌视角，度
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

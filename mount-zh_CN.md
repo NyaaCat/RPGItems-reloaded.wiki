@@ -22,12 +22,11 @@
 
 ## 属性
 
-* maxTicks
+* conditions
 
-  * 类型：int
-  * 默认：200
+  * 类型：Set&lt;String&gt;
 
-  最长骑乘时间
+  技能的条件。
 
 * cooldown
 
@@ -43,11 +42,12 @@
 
   生物的最远距离
 
-* conditions
+* maxTicks
 
-  * 类型：Set&lt;String&gt;
+  * 类型：int
+  * 默认：200
 
-  技能的条件。
+  最长骑乘时间
 
 * selectors
 

@@ -23,26 +23,12 @@
 
 ## 属性
 
-* duration
+* amplifier
 
   * 类型：int
-  * 默认：60
+  * **必填**
 
-  持续时间，游戏刻
-
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
-
-* effect
-
-  * 类型：PotionEffectType
-  * 默认：SPEED
-
-  状态效果
+  效果倍率
 
 * clear
 
@@ -51,25 +37,39 @@
 
   清除状态效果而非施放
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
+* duration
+
+  * 类型：int
+  * 默认：60
+
+  持续时间，游戏刻
+
+* effect
+
+  * 类型：PotionEffectType
+  * 默认：SPEED
+
+  状态效果
+
 * interval
 
   * 类型：int
   * 默认：0
 
   间隔时间，游戏刻
-
-* amplifier
-
-  * 类型：int
-  * **必填**
-
-  效果倍率
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * triggers
 

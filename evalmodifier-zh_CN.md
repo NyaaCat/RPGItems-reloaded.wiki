@@ -35,18 +35,18 @@ MISSING_LANG<properties.evalmodifier.main_description>
 
   修改器的目标物品。
 
-* targetProperty
-
-  * 类型：String
-
-  修改器的目标属性。
-
 * targetPower
 
   * 类型：String
   * **必填**
 
   修改器的目标技能。
+
+* targetProperty
+
+  * 类型：String
+
+  修改器的目标属性。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

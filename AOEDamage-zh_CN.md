@@ -23,12 +23,25 @@ MISSING_LANG<properties.aoedamage.main_description>
 
 ## 属性
 
-* damage
+* angle
 
   * 类型：double
-  * 默认：0.0
+  * 默认：180.0
 
   MISSING_LANG<message.power.no_description>
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -37,13 +50,6 @@ MISSING_LANG<properties.aoedamage.main_description>
 
   技能的耐久消耗量。
 
-* selfapplication
-
-  * 类型：boolean
-  * 默认：false
-
-  MISSING_LANG<message.power.no_description>
-
 * count
 
   * 类型：int
@@ -51,29 +57,30 @@ MISSING_LANG<properties.aoedamage.main_description>
 
   MISSING_LANG<message.power.no_description>
 
-* range
+* damage
 
-  * 类型：int
-  * 默认：10
+  * 类型：double
+  * 默认：0.0
 
   MISSING_LANG<message.power.no_description>
-
-* selectors
-
-  * 类型：Set&lt;String&gt;
-
-  应用到本技能的选择器。
-
-* triggers
-
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：RIGHT_CLICK
-
-  技能的触发。
 
 * delay
 
   * 类型：long
+  * 默认：0
+
+  MISSING_LANG<message.power.no_description>
+
+* incluePlayers
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
+* minrange
+
+  * 类型：int
   * 默认：0
 
   MISSING_LANG<message.power.no_description>
@@ -91,30 +98,23 @@ MISSING_LANG<properties.aoedamage.main_description>
 
   MISSING_LANG<message.power.no_description>
 
-* cooldown
+* range
 
   * 类型：int
-  * 默认：0
-
-  技能的冷却时间，以游戏刻为单位。
-
-* angle
-
-  * 类型：double
-  * 默认：180.0
+  * 默认：10
 
   MISSING_LANG<message.power.no_description>
 
-* conditions
+* selectors
 
   * 类型：Set&lt;String&gt;
 
-  技能的条件。
+  应用到本技能的选择器。
 
-* minrange
+* selfapplication
 
-  * 类型：int
-  * 默认：0
+  * 类型：boolean
+  * 默认：false
 
   MISSING_LANG<message.power.no_description>
 
@@ -125,12 +125,12 @@ MISSING_LANG<properties.aoedamage.main_description>
 
   MISSING_LANG<message.power.no_description>
 
-* incluePlayers
+* triggers
 
-  * 类型：boolean
-  * 默认：false
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
 
-  MISSING_LANG<message.power.no_description>
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

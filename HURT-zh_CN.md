@@ -29,19 +29,19 @@ MISSING_LANG<properties.hurt.main_description>
 
   MISSING_LANG<message.power.no_description>
 
-* priority
-
-  * 类型：int
-  * 默认：0
-
-  触发的优先级。
-
 * minDamage
 
   * 类型：double
   * 默认：-Infinity
 
   MISSING_LANG<message.power.no_description>
+
+* priority
+
+  * 类型：int
+  * 默认：0
+
+  触发的优先级。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

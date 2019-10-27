@@ -59,14 +59,14 @@ Add Attribute Modifier
 * uuidLeast
 
   * Type: int
-  * Default: 1895412290
+  * Default: 1637988440
 
   UUID least
 
 * uuidMost
 
   * Type: int
-  * Default: -1560722303
+  * Default: 1799110888
 
   UUID most
 

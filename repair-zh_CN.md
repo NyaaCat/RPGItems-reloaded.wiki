@@ -23,34 +23,6 @@
 
 ## 属性
 
-* amount
-
-  * 类型：int
-  * 默认：1
-
-  所需材料数量
-
-* durability
-
-  * 类型：int
-  * 默认：20
-
-  修复耐久值
-
-* display
-
-  * 类型：String
-  * **必填**
-
-  技能的提示文字。
-
-* triggers
-
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：RIGHT_CLICK
-
-  技能的触发。
-
 * abortOnFailure
 
   * 类型：boolean
@@ -64,6 +36,67 @@
   * 默认：false
 
   修理成功后中止后续技能
+
+* allowBreak
+
+  * 类型：boolean
+  * 默认：true
+
+  是否允许以负耐久修爆物品
+
+* amount
+
+  * 类型：int
+  * 默认：1
+
+  所需材料数量
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
+
+* customMessage
+
+  * 类型：String
+
+  材料不足时的自定义提示
+
+* display
+
+  * 类型：String
+  * **必填**
+
+  技能的提示文字。
+
+* durability
+
+  * 类型：int
+  * 默认：20
+
+  修复耐久值
+
+* isSneak
+
+  * 类型：boolean
+  * 默认：false
+
+  修理时是否需要潜行
+
+* material
+
+  * 类型：ItemStack
+  * **必填**
+
+  修理用材料
 
 * mode
 
@@ -79,13 +112,6 @@
 
   MISSING_LANG<message.power.no_description>
 
-* material
-
-  * 类型：ItemStack
-  * **必填**
-
-  修理用材料
-
 * showFailMsg
 
   * 类型：boolean
@@ -93,38 +119,12 @@
 
   是否显示提示
 
-* cooldown
+* triggers
 
-  * 类型：int
-  * 默认：0
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
 
-  技能的冷却时间，以游戏刻为单位。
-
-* customMessage
-
-  * 类型：String
-
-  材料不足时的自定义提示
-
-* isSneak
-
-  * 类型：boolean
-  * 默认：false
-
-  修理时是否需要潜行
-
-* allowBreak
-
-  * 类型：boolean
-  * 默认：true
-
-  是否允许以负耐久修爆物品
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

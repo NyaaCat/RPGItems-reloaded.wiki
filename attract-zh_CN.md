@@ -23,12 +23,39 @@
 
 ## 属性
 
+* attractPlayer
+
+  * 类型：boolean
+  * 默认：false
+
+  是否允许吸引玩家。
+
+* attractingEntityTickCost
+
+  * 类型：int
+  * 默认：0
+
+  吸引时每个实体每刻的耐久消耗。
+
 * attractingTickCost
 
   * 类型：int
   * 默认：0
 
   吸引时每刻的耐久消耗。
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -37,12 +64,33 @@
 
   技能的耐久消耗量。
 
+* duration
+
+  * 类型：int
+  * 默认：5
+
+  主动触发的持续时间。
+
 * maxSpeed
 
   * 类型：double
   * 默认：0.4
 
   最大速度。
+
+* radius
+
+  * 类型：int
+  * **必填**
+
+  有效半径。
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
 
 * selectors
 
@@ -56,54 +104,6 @@
   * 默认：RIGHT_CLICK
 
   技能的触发。
-
-* attractPlayer
-
-  * 类型：boolean
-  * 默认：false
-
-  是否允许吸引玩家。
-
-* duration
-
-  * 类型：int
-  * 默认：5
-
-  主动触发的持续时间。
-
-* requireHurtByEntity
-
-  * 类型：boolean
-  * 默认：true
-
-  MISSING_LANG<message.power.no_description>
-
-* attractingEntityTickCost
-
-  * 类型：int
-  * 默认：0
-
-  吸引时每个实体每刻的耐久消耗。
-
-* cooldown
-
-  * 类型：int
-  * 默认：0
-
-  技能的冷却时间，以游戏刻为单位。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
-
-* radius
-
-  * 类型：int
-  * **必填**
-
-  有效半径。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

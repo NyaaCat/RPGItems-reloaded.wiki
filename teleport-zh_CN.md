@@ -23,6 +23,19 @@
 
 ## 属性
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
+
 * cost
 
   * 类型：int
@@ -37,25 +50,12 @@
 
   最大距离
 
-* cooldown
-
-  * 类型：int
-  * 默认：0
-
-  技能的冷却时间，以游戏刻为单位。
-
 * targetMode
 
   * 类型：Teleport$TargetMode
   * 默认：DEFAULT
 
   寻找传送点的模式
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * triggers
 

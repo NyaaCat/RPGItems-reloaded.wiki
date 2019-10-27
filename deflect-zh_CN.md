@@ -23,13 +23,6 @@
 
 ## 属性
 
-* duration
-
-  * 类型：int
-  * 默认：50
-
-  持续时间
-
 * chance
 
   * 类型：int
@@ -37,26 +30,11 @@
 
   被动弹反的百分比几率
 
-* cost
+* conditions
 
-  * 类型：int
-  * 默认：0
+  * 类型：Set&lt;String&gt;
 
-  技能的耐久消耗量。
-
-* cooldownpassive
-
-  * 类型：int
-  * 默认：0
-
-  被动弹反的冷却时间
-
-* deflectCost
-
-  * 类型：int
-  * 默认：0
-
-  每次弹反的耐久消耗量。
+  技能的条件。
 
 * cooldown
 
@@ -65,18 +43,40 @@
 
   技能的冷却时间，以游戏刻为单位。
 
+* cooldownpassive
+
+  * 类型：int
+  * 默认：0
+
+  被动弹反的冷却时间
+
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
+* deflectCost
+
+  * 类型：int
+  * 默认：0
+
+  每次弹反的耐久消耗量。
+
+* duration
+
+  * 类型：int
+  * 默认：50
+
+  持续时间
+
 * facing
 
   * 类型：double
   * 默认：30.0
 
   最大有效视角，度
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * triggers
 

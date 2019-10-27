@@ -23,24 +23,29 @@
 
 ## 属性
 
+* allowedInvSlots
+
+  * 类型：List&lt;Integer&gt;
+
+  可以使用的背包格，-1为禁用背包
+
+* allowedItems
+
+  * 类型：Set&lt;String&gt;
+
+  可以使用的 RPGItem
+
 * allowedSlots
 
   * 类型：List&lt;EquipmentSlot&gt;
 
   可以使用的装备栏
 
-* requireHurtByEntity
+* conditions
 
-  * 类型：boolean
-  * 默认：true
+  * 类型：Set&lt;String&gt;
 
-  MISSING_LANG<message.power.no_description>
-
-* allowedInvSlots
-
-  * 类型：List&lt;Integer&gt;
-
-  可以使用的背包格，-1为禁用背包
+  技能的条件。
 
 * limit
 
@@ -49,17 +54,12 @@
 
   配件数量
 
-* allowedItems
+* requireHurtByEntity
 
-  * 类型：Set&lt;String&gt;
+  * 类型：boolean
+  * 默认：true
 
-  可以使用的 RPGItem
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
+  MISSING_LANG<message.power.no_description>
 
 * selectors
 

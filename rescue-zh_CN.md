@@ -22,19 +22,18 @@
 
 ## 属性
 
-* useBed
+* conditions
 
-  * 类型：boolean
-  * 默认：true
+  * 类型：Set&lt;String&gt;
 
-  是否回床（而非出生点）
+  技能的条件。
 
-* healthTrigger
+* cooldown
 
   * 类型：int
-  * 默认：4
+  * 默认：0
 
-  血量触发
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -50,18 +49,12 @@
 
   伤害触发
 
-* cooldown
+* healthTrigger
 
   * 类型：int
-  * 默认：0
+  * 默认：4
 
-  技能的冷却时间，以游戏刻为单位。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
+  血量触发
 
 * inPlace
 
@@ -69,6 +62,13 @@
   * 默认：false
 
   是否原地拯救
+
+* useBed
+
+  * 类型：boolean
+  * 默认：true
+
+  是否回床（而非出生点）
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

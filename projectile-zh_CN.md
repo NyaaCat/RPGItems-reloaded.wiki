@@ -23,12 +23,19 @@
 
 ## 属性
 
-* projectileType
+* amount
 
-  * 类型：Class&lt;? extends Projectile&gt;
-  * 默认：snowball
+  * 类型：int
+  * 默认：5
 
-  弹射物类型
+  弹射物的数量
+
+* applyForce
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
 
 * burstCount
 
@@ -37,12 +44,25 @@
 
   发射次数
 
-* amount
+* burstInterval
 
   * 类型：int
-  * 默认：5
+  * 默认：1
 
-  弹射物的数量
+  每次发射之间的间隔
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * **必填**
+
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -51,11 +71,32 @@
 
   技能的耐久消耗量。
 
+* gravity
+
+  * 类型：boolean
+  * 默认：true
+
+  弹射物是否受到重力影响
+
+* isCone
+
+  * 类型：boolean
+  * **必填**
+
+  是否以锥形发射弹射物
+
 * isIncendiary
 
   * 类型：Boolean
 
   爆炸物是否会点火
+
+* projectileType
+
+  * 类型：Class&lt;? extends Projectile&gt;
+  * 默认：snowball
+
+  弹射物类型
 
 * range
 
@@ -63,6 +104,27 @@
   * 默认：15
 
   弹射物的散射角
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
+
+* setFireballDirection
+
+  * 类型：boolean
+  * 默认：false
+
+  是否设置火球的方向使其不偏离
+
+* speed
+
+  * 类型：double
+  * 默认：1.0
+
+  弹射物速度
 
 * suppressArrow
 
@@ -78,73 +140,11 @@
 
   技能的触发。
 
-* setFireballDirection
-
-  * 类型：boolean
-  * 默认：false
-
-  是否设置火球的方向使其不偏离
-
-* isCone
-
-  * 类型：boolean
-  * **必填**
-
-  是否以锥形发射弹射物
-
-* burstInterval
-
-  * 类型：int
-  * 默认：1
-
-  每次发射之间的间隔
-
-* speed
-
-  * 类型：double
-  * 默认：1.0
-
-  弹射物速度
-
-* applyForce
-
-  * 类型：boolean
-  * 默认：false
-
-  MISSING_LANG<message.power.no_description>
-
-* requireHurtByEntity
-
-  * 类型：boolean
-  * 默认：true
-
-  MISSING_LANG<message.power.no_description>
-
-* gravity
-
-  * 类型：boolean
-  * 默认：true
-
-  弹射物是否受到重力影响
-
 * yield
 
   * 类型：Double
 
   爆炸物的爆炸半径
-
-* cooldown
-
-  * 类型：int
-  * **必填**
-
-  技能的冷却时间，以游戏刻为单位。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

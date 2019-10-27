@@ -14,8 +14,8 @@
   可以使用其他 RPGItem 作为配件。将会触发配件上的 ATTACHMENT 触发
 * [吸引 (rpgitems:attract)](./attract-zh_CN)
   吸引附近的怪物到玩家
-* [MISSING_LANG<properties.beam.main_name> (rpgitems:beam)](./beam-zh_CN)
-  MISSING_LANG<properties.beam.main_description>
+* [粒子束 (rpgitems:beam)](./beam-zh_CN)
+  发射飞行的粒子束，粒子束有多种参数控制其行为。
 * [MISSING_LANG<properties.cancelbowarrow.main_name> (rpgitems:cancelbowarrow)](./cancelbowarrow-zh_CN)
   MISSING_LANG<properties.cancelbowarrow.main_description>
 * [勇气绝杀 (rpgitems:charge)](./charge-zh_CN)

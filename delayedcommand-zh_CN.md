@@ -23,12 +23,24 @@
 
 ## 属性
 
-* requireHurtByEntity
+* command
 
-  * 类型：boolean
-  * 默认：true
+  * 类型：String
 
-  MISSING_LANG<message.power.no_description>
+  执行的命令
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * **必填**
+
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -51,24 +63,18 @@
 
   技能的提示文字。
 
-* cooldown
-
-  * 类型：int
-  * **必填**
-
-  技能的冷却时间，以游戏刻为单位。
-
 * permission
 
   * 类型：String
 
   执行指令所需的临时权限
 
-* conditions
+* requireHurtByEntity
 
-  * 类型：Set&lt;String&gt;
+  * 类型：boolean
+  * 默认：true
 
-  技能的条件。
+  MISSING_LANG<message.power.no_description>
 
 * triggers
 
@@ -76,12 +82,6 @@
   * 默认：RIGHT_CLICK
 
   技能的触发。
-
-* command
-
-  * 类型：String
-
-  执行的命令
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

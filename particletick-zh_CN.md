@@ -23,88 +23,11 @@
 
 ## 属性
 
-* cost
+* conditions
 
-  * 类型：int
-  * 默认：0
+  * 类型：Set&lt;String&gt;
 
-  技能的耐久消耗量。
-
-* dustSize
-
-  * 类型：double
-  * 默认：0.0
-
-  尘埃粒子效果的大小
-
-* triggers
-
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：TICK
-
-  技能的触发。
-
-* particleCount
-
-  * 类型：int
-  * 默认：1
-
-  粒子效果的数量
-
-* offsetX
-
-  * 类型：double
-  * 默认：0.0
-
-  X 偏移
-
-* requireHurtByEntity
-
-  * 类型：boolean
-  * 默认：true
-
-  MISSING_LANG<message.power.no_description>
-
-* offsetZ
-
-  * 类型：double
-  * 默认：0.0
-
-  Z 偏移
-
-* offsetY
-
-  * 类型：double
-  * 默认：0.0
-
-  Y 偏移
-
-* material
-
-  * 类型：Material
-
-  粒子效果的材质
-
-* dustColor
-
-  * 类型：int
-  * 默认：0
-
-  尘埃粒子效果的颜色
-
-* extra
-
-  * 类型：double
-  * 默认：1.0
-
-  附加数据
-
-* effect
-
-  * 类型：Effect
-  * 默认：MOBSPAWNER_FLAMES
-
-  视觉效果
+  技能的条件。
 
 * cooldown
 
@@ -113,18 +36,47 @@
 
   技能的冷却时间，以游戏刻为单位。
 
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
+* dustColor
+
+  * 类型：int
+  * 默认：0
+
+  尘埃粒子效果的颜色
+
+* dustSize
+
+  * 类型：double
+  * 默认：0.0
+
+  尘埃粒子效果的大小
+
+* effect
+
+  * 类型：Effect
+  * 默认：MOBSPAWNER_FLAMES
+
+  视觉效果
+
+* extra
+
+  * 类型：double
+  * 默认：1.0
+
+  附加数据
+
 * force
 
   * 类型：boolean
   * 默认：false
 
   强制显示粒子
-
-* particle
-
-  * 类型：Particle
-
-  粒子效果
 
 * interval
 
@@ -133,11 +85,59 @@
 
   间隔时间，游戏刻
 
-* conditions
+* material
 
-  * 类型：Set&lt;String&gt;
+  * 类型：Material
 
-  技能的条件。
+  粒子效果的材质
+
+* offsetX
+
+  * 类型：double
+  * 默认：0.0
+
+  X 偏移
+
+* offsetY
+
+  * 类型：double
+  * 默认：0.0
+
+  Y 偏移
+
+* offsetZ
+
+  * 类型：double
+  * 默认：0.0
+
+  Z 偏移
+
+* particle
+
+  * 类型：Particle
+
+  粒子效果
+
+* particleCount
+
+  * 类型：int
+  * 默认：1
+
+  粒子效果的数量
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：TICK
+
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

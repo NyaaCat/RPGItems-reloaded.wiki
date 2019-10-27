@@ -23,19 +23,25 @@
 
 ## 属性
 
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
-
 * chance
 
   * 类型：double
   * 默认：20.0
 
   触发几率，百分比
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
 
 * distance
 
@@ -50,12 +56,6 @@
   * 默认：4.0
 
   MISSING_LANG<message.power.no_description>
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * triggers
 

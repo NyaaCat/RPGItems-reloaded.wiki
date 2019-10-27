@@ -28,18 +28,18 @@
 
   技能的提示文字。
 
-* isStatic
-
-  * 类型：boolean
-  * 默认：false
-
-  是否仅在触发开始时测试条件。
-
 * expression
 
   * 类型：String
 
   计算条件结果的表达式
+
+* id
+
+  * 类型：String
+  * **必填**
+
+  此条件/选择器的ID。
 
 * isCritical
 
@@ -48,12 +48,12 @@
 
   条件失败时是否中止当前触发。
 
-* id
+* isStatic
 
-  * 类型：String
-  * **必填**
+  * 类型：boolean
+  * 默认：false
 
-  此条件/选择器的ID。
+  是否仅在触发开始时测试条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

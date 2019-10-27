@@ -23,12 +23,25 @@
 
 ## 属性
 
-* duration
+* amplifier
+
+  * 类型：int
+  * 默认：1
+
+  效果倍率。
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
 
   * 类型：int
   * **必填**
 
-  持续时间，游戏刻。
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -43,19 +56,12 @@
 
   技能的提示文字。
 
-* selfapplication
-
-  * 类型：boolean
-  * 默认：true
-
-  是否对自身使用。
-
-* cooldown
+* duration
 
   * 类型：int
   * **必填**
 
-  技能的冷却时间，以游戏刻为单位。
+  持续时间，游戏刻。
 
 * range
 
@@ -64,24 +70,18 @@
 
   有效范围，方块。
 
-* amplifier
-
-  * 类型：int
-  * 默认：1
-
-  效果倍率。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
-
 * selectors
 
   * 类型：Set&lt;String&gt;
 
   应用到本技能的选择器。
+
+* selfapplication
+
+  * 类型：boolean
+  * 默认：true
+
+  是否对自身使用。
 
 * triggers
 

@@ -22,13 +22,6 @@
 
 ## 属性
 
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
-
 * chance
 
   * 类型：int
@@ -36,18 +29,25 @@
 
   触发几率， 1/n
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cost
+
+  * 类型：int
+  * 默认：0
+
+  技能的耐久消耗量。
+
 * knockUpPower
 
   * 类型：double
   * 默认：2.0
 
   MISSING_LANG<message.power.no_description>
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

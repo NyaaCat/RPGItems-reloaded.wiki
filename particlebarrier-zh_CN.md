@@ -23,12 +23,25 @@
 
 ## 属性
 
-* projected
+* barrierHealth
 
-  * 类型：boolean
-  * 默认：false
+  * 类型：double
+  * 默认：40.0
 
-  是否为投射屏障
+  满盾的生命值
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -36,6 +49,20 @@
   * 默认：0
 
   技能的耐久消耗量。
+
+* effect
+
+  * 类型：PotionEffectType
+  * 默认：INCREASE_DAMAGE
+
+  屏障的效果
+
+* energyDecay
+
+  * 类型：double
+  * 默认：1.5
+
+  能量每秒的衰减
 
 * energyPerBarrier
 
@@ -51,32 +78,12 @@
 
   每级力量效果所需要的能量
 
-* effect
+* projected
 
-  * 类型：PotionEffectType
-  * 默认：INCREASE_DAMAGE
+  * 类型：boolean
+  * 默认：false
 
-  屏障的效果
-
-* cooldown
-
-  * 类型：int
-  * 默认：0
-
-  技能的冷却时间，以游戏刻为单位。
-
-* energyDecay
-
-  * 类型：double
-  * 默认：1.5
-
-  能量每秒的衰减
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
+  是否为投射屏障
 
 * triggers
 
@@ -84,13 +91,6 @@
   * 默认：RIGHT_CLICK,TICK
 
   技能的触发。
-
-* barrierHealth
-
-  * 类型：double
-  * 默认：40.0
-
-  满盾的生命值
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

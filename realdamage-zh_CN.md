@@ -22,19 +22,11 @@
 
 ## 属性
 
-* cost
+* conditions
 
-  * 类型：int
-  * 默认：0
+  * 类型：Set&lt;String&gt;
 
-  技能的耐久消耗量。
-
-* realDamage
-
-  * 类型：double
-  * 默认：0.0
-
-  真实伤害量
+  技能的条件。
 
 * cooldown
 
@@ -43,11 +35,12 @@
 
   技能的冷却时间，以游戏刻为单位。
 
-* conditions
+* cost
 
-  * 类型：Set&lt;String&gt;
+  * 类型：int
+  * 默认：0
 
-  技能的条件。
+  技能的耐久消耗量。
 
 * minDamage
 
@@ -55,6 +48,13 @@
   * 默认：0.0
 
   触发该技能的最小伤害
+
+* realDamage
+
+  * 类型：double
+  * 默认：0.0
+
+  真实伤害量
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

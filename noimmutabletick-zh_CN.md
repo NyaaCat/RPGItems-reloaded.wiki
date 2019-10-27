@@ -22,18 +22,18 @@
 
 ## 属性
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * immuneTime
 
   * 类型：int
   * 默认：1
 
   MISSING_LANG<message.power.no_description>
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

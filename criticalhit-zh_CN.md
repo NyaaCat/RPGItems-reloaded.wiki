@@ -22,32 +22,12 @@
 
 ## 属性
 
-* setBaseDamage
-
-  * 类型：boolean
-  * 默认：false
-
-  是否设为基础伤害（伤害增益可叠加）
-
-* chance
-
-  * 类型：double
-  * 默认：20.0
-
-  暴击几率
-
 * backstabChance
 
   * 类型：double
   * 默认：20.0
 
   背刺几率
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
 
 * backstabFactor
 
@@ -56,12 +36,32 @@
 
   背刺倍率
 
+* chance
+
+  * 类型：double
+  * 默认：20.0
+
+  暴击几率
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * factor
 
   * 类型：double
   * 默认：1.5
 
   暴击倍率
+
+* setBaseDamage
+
+  * 类型：boolean
+  * 默认：false
+
+  是否设为基础伤害（伤害增益可叠加）
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

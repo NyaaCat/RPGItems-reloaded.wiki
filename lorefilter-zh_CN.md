@@ -22,12 +22,11 @@
 
 ## 属性
 
-* regex
+* desc
 
   * 类型：String
-  * **必填**
 
-  正则表达式
+  技能的提示文字
 
 * find
 
@@ -36,11 +35,12 @@
 
   是否只需要在lore中找到该正则表达式。
 
-* desc
+* regex
 
   * 类型：String
+  * **必填**
 
-  技能的提示文字
+  正则表达式
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

@@ -23,19 +23,18 @@
 
 ## 属性
 
-* requireHurtByEntity
-
-  * 类型：boolean
-  * 默认：true
-
-  MISSING_LANG<message.power.no_description>
-
-* cost
+* base
 
   * 类型：int
-  * 默认：0
+  * **必填**
 
-  技能的耐久消耗量。
+  护盾的地基
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
 
 * cooldown
 
@@ -44,18 +43,19 @@
 
   技能的冷却时间，以游戏刻为单位。
 
-* conditions
+* cost
 
-  * 类型：Set&lt;String&gt;
+  * 类型：int
+  * 默认：0
 
-  技能的条件。
+  技能的耐久消耗量。
 
-* triggers
+* height
 
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：RIGHT_CLICK
+  * 类型：int
+  * **必填**
 
-  技能的触发。
+  护盾的高度
 
 * radius
 
@@ -64,26 +64,26 @@
 
   护盾的半径
 
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
+
+  技能的触发。
+
 * ttl
 
   * 类型：int
   * 默认：100
 
   护盾的持续时间
-
-* base
-
-  * 类型：int
-  * **必填**
-
-  护盾的地基
-
-* height
-
-  * 类型：int
-  * **必填**
-
-  护盾的高度
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

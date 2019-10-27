@@ -22,11 +22,23 @@
 
 ## 属性
 
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
 * displayText
 
   * 类型：String
 
   技能的提示文字。
+
+* id
+
+  * 类型：String
+
+  此条件/选择器的ID。
 
 * init
 
@@ -35,13 +47,6 @@
 
   初始值
 
-* isStatic
-
-  * 类型：boolean
-  * 默认：true
-
-  是否仅在触发开始时测试条件。
-
 * isCritical
 
   * 类型：boolean
@@ -49,17 +54,12 @@
 
   条件失败时是否中止当前触发。
 
-* id
+* isStatic
 
-  * 类型：String
+  * 类型：boolean
+  * 默认：true
 
-  此条件/选择器的ID。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
+  是否仅在触发开始时测试条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

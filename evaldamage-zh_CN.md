@@ -23,18 +23,11 @@
 
 ## 属性
 
-* setBaseDamage
+* conditions
 
-  * 类型：boolean
-  * 默认：false
+  * 类型：Set&lt;String&gt;
 
-  是否设为基础伤害（伤害增益可叠加）
-
-* expression
-
-  * 类型：String
-
-  计算伤害的表达式
+  技能的条件。
 
 * display
 
@@ -42,11 +35,18 @@
 
   显示名称
 
-* conditions
+* expression
 
-  * 类型：Set&lt;String&gt;
+  * 类型：String
 
-  技能的条件。
+  计算伤害的表达式
+
+* setBaseDamage
+
+  * 类型：boolean
+  * 默认：false
+
+  是否设为基础伤害（伤害增益可叠加）
 
 * triggers
 

@@ -23,13 +23,6 @@
 
 ## 属性
 
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
-
 * chance
 
   * 类型：int
@@ -43,12 +36,12 @@
 
   技能的条件。
 
-* triggers
+* cost
 
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：HIT
+  * 类型：int
+  * 默认：0
 
-  技能的触发。
+  技能的耐久消耗量。
 
 * factor
 
@@ -56,6 +49,13 @@
   * 默认：1.0
 
   吸血量的系数
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：HIT
+
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

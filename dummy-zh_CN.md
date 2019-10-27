@@ -23,75 +23,6 @@
 
 ## 属性
 
-* cost
-
-  * 类型：int
-  * 默认：0
-
-  技能的耐久消耗量。
-
-* display
-
-  * 类型：String
-
-  技能的提示文字。
-
-* successResult
-
-  * 类型：TriggerResult
-  * 默认：OK
-
-  成功时的结果
-
-* triggers
-
-  * 类型：Set&lt;Trigger&gt;
-  * 默认：RIGHT_CLICK
-
-  技能的触发。
-
-* doEnchReduceCost
-
-  * 类型：boolean
-  * 默认：false
-
-  MISSING_LANG<message.power.no_description>
-
-* requireHurtByEntity
-
-  * 类型：boolean
-  * 默认：true
-
-  MISSING_LANG<message.power.no_description>
-
-* enchantmentType
-
-  * 类型：String
-  * 默认：unbreaking
-
-  MISSING_LANG<message.power.no_description>
-
-* enchCostPercentage
-
-  * 类型：double
-  * 默认：6.0
-
-  MISSING_LANG<message.power.no_description>
-
-* showCDWarning
-
-  * 类型：boolean
-  * 默认：true
-
-  是否显示冷却消息
-
-* costResult
-
-  * 类型：TriggerResult
-  * 默认：COST
-
-  无法消耗耐久时的结果
-
 * checkDurabilityBound
 
   * 类型：boolean
@@ -99,19 +30,11 @@
 
   是否检查物品的耐久边界
 
-* cooldownResult
+* conditions
 
-  * 类型：TriggerResult
-  * 默认：COOLDOWN
+  * 类型：Set&lt;String&gt;
 
-  冷却时的结果
-
-* globalCooldown
-
-  * 类型：boolean
-  * 默认：false
-
-  MISSING_LANG<message.power.no_description>
+  技能的条件。
 
 * cooldown
 
@@ -127,18 +50,19 @@
 
   冷却时间的标识
 
-* costByEnchantment
+* cooldownResult
 
-  * 类型：boolean
-  * 默认：false
+  * 类型：TriggerResult
+  * 默认：COOLDOWN
 
-  MISSING_LANG<message.power.no_description>
+  冷却时的结果
 
-* conditions
+* cost
 
-  * 类型：Set&lt;String&gt;
+  * 类型：int
+  * 默认：0
 
-  技能的条件。
+  技能的耐久消耗量。
 
 * costByDamage
 
@@ -146,6 +70,82 @@
   * 默认：false
 
   MISSING_LANG<message.power.no_description>
+
+* costByEnchantment
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
+* costResult
+
+  * 类型：TriggerResult
+  * 默认：COST
+
+  无法消耗耐久时的结果
+
+* display
+
+  * 类型：String
+
+  技能的提示文字。
+
+* doEnchReduceCost
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
+* enchCostPercentage
+
+  * 类型：double
+  * 默认：6.0
+
+  MISSING_LANG<message.power.no_description>
+
+* enchantmentType
+
+  * 类型：String
+  * 默认：unbreaking
+
+  MISSING_LANG<message.power.no_description>
+
+* globalCooldown
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
+
+* showCDWarning
+
+  * 类型：boolean
+  * 默认：true
+
+  是否显示冷却消息
+
+* successResult
+
+  * 类型：TriggerResult
+  * 默认：OK
+
+  成功时的结果
+
+* triggers
+
+  * 类型：Set&lt;Trigger&gt;
+  * 默认：RIGHT_CLICK
+
+  技能的触发。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

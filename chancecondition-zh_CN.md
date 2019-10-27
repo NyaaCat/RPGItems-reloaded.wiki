@@ -22,12 +22,6 @@
 
 ## 属性
 
-* displayText
-
-  * 类型：String
-
-  技能的提示文字。
-
 * chancePercentage
 
   * 类型：double
@@ -35,12 +29,17 @@
 
   成功率
 
-* isStatic
+* displayText
 
-  * 类型：boolean
-  * 默认：false
+  * 类型：String
 
-  是否仅在触发开始时测试条件。
+  技能的提示文字。
+
+* id
+
+  * 类型：String
+
+  此条件/选择器的ID。
 
 * isCritical
 
@@ -49,11 +48,12 @@
 
   条件失败时是否中止当前触发。
 
-* id
+* isStatic
 
-  * 类型：String
+  * 类型：boolean
+  * 默认：false
 
-  此条件/选择器的ID。
+  是否仅在触发开始时测试条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

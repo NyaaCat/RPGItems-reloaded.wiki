@@ -29,32 +29,19 @@
 
   数值
 
-* name
-
-  * 类型：String
-  * **必填**
-
-  属性名称
-
-* uuidMost
-
-  * 类型：int
-  * 默认：465061970
-
-  UUID 前半部分
-
-* slot
-
-  * 类型：EquipmentSlot
-
-  物品栏位
-
 * attribute
 
   * 类型：Attribute
   * **必填**
 
   属性
+
+* name
+
+  * 类型：String
+  * **必填**
+
+  属性名称
 
 * operation
 
@@ -63,12 +50,25 @@
 
   操作
 
+* slot
+
+  * 类型：EquipmentSlot
+
+  物品栏位
+
 * uuidLeast
 
   * 类型：int
-  * 默认：-1024844222
+  * 默认：2051483071
 
   UUID 后半部分
+
+* uuidMost
+
+  * 类型：int
+  * 默认：1901875050
+
+  UUID 前半部分
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

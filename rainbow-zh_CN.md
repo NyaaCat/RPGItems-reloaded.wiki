@@ -23,12 +23,18 @@
 
 ## 属性
 
-* isFire
+* conditions
 
-  * 类型：boolean
-  * 默认：false
+  * 类型：Set&lt;String&gt;
 
-  发射火方块
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
 
 * cost
 
@@ -44,18 +50,12 @@
 
   数量
 
-* cooldown
+* isFire
 
-  * 类型：int
-  * 默认：0
+  * 类型：boolean
+  * 默认：false
 
-  技能的冷却时间，以游戏刻为单位。
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
+  发射火方块
 
 * triggers
 

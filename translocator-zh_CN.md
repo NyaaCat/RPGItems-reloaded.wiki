@@ -22,19 +22,11 @@
 
 ## 属性
 
-* setupCost
+* conditions
 
-  * 类型：int
-  * 默认：0
+  * 类型：Set&lt;String&gt;
 
-  建立信标所需消耗
-
-* tpCost
-
-  * 类型：int
-  * 默认：0
-
-  传送所需消耗
+  技能的条件。
 
 * cooldown
 
@@ -43,11 +35,12 @@
 
   技能的冷却时间，以游戏刻为单位。
 
-* conditions
+* setupCost
 
-  * 类型：Set&lt;String&gt;
+  * 类型：int
+  * 默认：0
 
-  技能的条件。
+  建立信标所需消耗
 
 * speed
 
@@ -55,6 +48,13 @@
   * 默认：1.0
 
   MISSING_LANG<message.power.no_description>
+
+* tpCost
+
+  * 类型：int
+  * 默认：0
+
+  传送所需消耗
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->

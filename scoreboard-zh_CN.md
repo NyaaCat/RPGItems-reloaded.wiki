@@ -23,6 +23,26 @@
 
 ## 属性
 
+* abortOnSuccess
+
+  * 类型：boolean
+  * 默认：false
+
+  成功后中止后续技能
+
+* conditions
+
+  * 类型：Set&lt;String&gt;
+
+  技能的条件。
+
+* cooldown
+
+  * 类型：int
+  * 默认：0
+
+  技能的冷却时间，以游戏刻为单位。
+
 * cost
 
   * 类型：int
@@ -30,12 +50,45 @@
 
   技能的耐久消耗量。
 
+* delay
+
+  * 类型：long
+  * 默认：20
+
+  MISSING_LANG<message.power.no_description>
+
+* objective
+
+  * 类型：String
+
+  MISSING_LANG<message.power.no_description>
+
+* requireHurtByEntity
+
+  * 类型：boolean
+  * 默认：true
+
+  MISSING_LANG<message.power.no_description>
+
+* reverseTagAfterDelay
+
+  * 类型：boolean
+  * 默认：false
+
+  MISSING_LANG<message.power.no_description>
+
 * scoreOperation
 
   * 类型：Scoreboard$ScoreboardOperation
   * 默认：NO_OP
 
   MISSING_LANG<message.power.no_description>
+
+* tag
+
+  * 类型：String
+
+  需要添加或移除的标签，`TO_ADD,!TO_REMOVE`
 
 * team
 
@@ -49,59 +102,6 @@
   * 默认：RIGHT_CLICK
 
   技能的触发。
-
-* objective
-
-  * 类型：String
-
-  MISSING_LANG<message.power.no_description>
-
-* abortOnSuccess
-
-  * 类型：boolean
-  * 默认：false
-
-  成功后中止后续技能
-
-* requireHurtByEntity
-
-  * 类型：boolean
-  * 默认：true
-
-  MISSING_LANG<message.power.no_description>
-
-* delay
-
-  * 类型：long
-  * 默认：20
-
-  MISSING_LANG<message.power.no_description>
-
-* cooldown
-
-  * 类型：int
-  * 默认：0
-
-  技能的冷却时间，以游戏刻为单位。
-
-* tag
-
-  * 类型：String
-
-  需要添加或移除的标签，`TO_ADD,!TO_REMOVE`
-
-* conditions
-
-  * 类型：Set&lt;String&gt;
-
-  技能的条件。
-
-* reverseTagAfterDelay
-
-  * 类型：boolean
-  * 默认：false
-
-  MISSING_LANG<message.power.no_description>
 
 * value
 

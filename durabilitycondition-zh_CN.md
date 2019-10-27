@@ -28,12 +28,12 @@
 
   技能的提示文字。
 
-* isStatic
+* durabilityMax
 
-  * 类型：boolean
-  * 默认：false
+  * 类型：int
+  * 默认：2147483647
 
-  是否仅在触发开始时测试条件。
+  耐久需小于该值
 
 * durabilityMin
 
@@ -42,12 +42,11 @@
 
   耐久需大于该值
 
-* durabilityMax
+* id
 
-  * 类型：int
-  * 默认：2147483647
+  * 类型：String
 
-  耐久需小于该值
+  此条件/选择器的ID。
 
 * isCritical
 
@@ -56,11 +55,12 @@
 
   条件失败时是否中止当前触发。
 
-* id
+* isStatic
 
-  * 类型：String
+  * 类型：boolean
+  * 默认：false
 
-  此条件/选择器的ID。
+  是否仅在触发开始时测试条件。
 
 <!-- beginCustomProperties -->
 <!-- endCustomProperties -->
