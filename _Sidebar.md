@@ -58,6 +58,7 @@
 ## Tutorial
 
 * [Basic Item Creation](Tutorials)
+* [Item General](Item-General)
 
 ## Concepts
 
