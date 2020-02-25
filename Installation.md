@@ -1,3 +1,11 @@
+# Installation of RPGItems v3.8
+
+1. Install Vault, [LangUtils](https://github.com/NyaaCat/LanguageUtils/releases) and [Shadowed NyaaCore](https://ci.nyaacat.com/job/NyaaCore/)(File name may looks like NyaaCore-mc<mcversion>-<buildversion>-shadowed.jar).
+2. Install RPGItems v3.8 from release page, or [our ci](https://ci.nyaacat.com/job/RPGItems-reloaded/)
+3. [Optional] Install Protocollib and rpgitems-ext-nyaacat for some additional powers
+
+### Note: Power Beam's behavior may change since some of it's variables' name has been changed.
+
 # Installation of RPGItems v3.7
 
 1. Install Vault, [LangUtils](https://github.com/NyaaCat/LanguageUtils/releases) and [NyaaCore](https://github.com/NyaaCat/NyaaCore/releases)
