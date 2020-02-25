@@ -1,6 +1,19 @@
-Using RPGItem, we can create RPG styled gaming items. It supports a large variety of effects like Sound, Damage, Particle Effect and Laser Beams.
+Using RPGItem, we can create RPG styled gaming items. 
 
-# Item Structure
+It supports a large variety of effects like Sound, Damage, Particle Effect and Laser Beams.
+
+Generally, a RPGItem contains some [[Basic Properties | Basic Item Properties]], powers, conditions, markers and modifiers.
+
+Basic Properties is common properties that every item have, like name, lore, damage, item.
+
+Powers is the core of RPGItems. It gives items different functionality.
+
+Conditions determine wether a power can be triggered or not. (e.g. Check an item's durabiltity. If durability is lower than a specific value, the power on this item can't be triggered.) Conditions must have an `id` to recognized by powers.
+
+Markers have some special functions that an item should always have, like Attribute Modifier, Unique, Unbreakable.
+
+# Basic Properties
+
 ## display
 
 `/rpgitem display <item> <displayName>`
