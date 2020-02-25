@@ -53,4 +53,31 @@ e.g. Command `/rpgitem item example BOW` can change item `example` 's item mater
 
 #### NOTE: 2.If any type of item was break by user click (e.g. put a banboo item into flower pot, bucket item take water from a lake), please tell us what happened.
 
+#### durability
+RPGItem use standalone durability system to let you have a more accurate control for an item.
+
+Power's cost property will cost durability when the power is triggered.
+
+`/rpgitem durability <item> <defaultDurability>`
+
+Set default and max durability 
+
+e.g. `/rpgitem durability <item> 500` will set `item`'s default and max durability to 500.
+
+`/rpgitem durability <item> <barformat/bound/default/infinite/togglebar>`
+
+this command can modify specific durability property for an item.
+
+`togglebar` can enable/disable a durability bar on an item. Durability bar can be displayed on item lore to indicate the durability of an item.
+
+`barformat` control the durability bar style.
+
+`bound` have two parameters, lower bound and upper bound. (e.g. `/rpgitem durability <item> bound 100 200`)
+
+
+
+
+
+
+
 
