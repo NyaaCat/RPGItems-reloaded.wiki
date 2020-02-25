@@ -1,8 +1,12 @@
 Welcome to RPGItems Wiki.
 
-Current mainline version - 3.8 for 1.14.4 *alpha*
+Current mainline version - 3.8 for 1.15.2 *alpha*
 
 ***
+
+## RPGItem v3.8 for 1.15.2
+
+This is the main stream develop branch. Contains many bug fixes & new features.
 
 ## RPGItem v3.8 for 1.14.4
 
