@@ -1,0 +1,2 @@
+你可以在物品描述中和名称中使用PlaceholderAPI变量，将自动以持有者身份解析
+某些表达式也可以使用PlaceholderAPI变量
