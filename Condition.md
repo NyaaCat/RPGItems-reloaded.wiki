@@ -58,8 +58,20 @@ It is a scoreboard-based condition, return true if the player's `score`, `tag`, 
 
 `score` uses a syntax like `score_name:min,max another_score_name:min,max`.  
 `tag` uses a syntax like `MUST_HAVE,!MUST_NOT_HAVE`.  
-`team` uses a syntax like `MUST_ON,!MUST_NOT_ON`. Only the first `MUST_ON` spec takes effect.  
+`team` uses a syntax like `MUST_ON,!MUST_NOT_ON`. Only the first `MUST_ON` spec takes effect. 
+
+### Placeholder Condition
+
+* Name: `rpgitems:placeholdercondition`
+* Can be static: Yes
+* Can be critical: Yes
+
+It is a placeholder condition, return true if placeholder's value matches the "value" value with defined operator. 
+
+`placeholder` uses a syntax like PlaceholderAPI placeholder `%player_name%`.  
+`value` is a string to match `PlayerOne`.  
+`operator` canbe `==`,`!=`,`===`(equals ignore case),`!==`(not equals ignore case),`>`,`>=`,`<`,`<=`,`contain(s)`,`!contain(s)`,`startwith`,`endwith`,`match(es)`,`!matches`. `match` and `!match` operators can parse the regex pattern in the "value" section.
 
 ## Complex Conditions
 
-TBD
+see andcondition etc.
