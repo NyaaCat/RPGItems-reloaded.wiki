@@ -78,7 +78,7 @@ In most cases, the plugin works out-of-the-box and all configuration about items
 
     * fs_lock
 
-      **Do not edit it.** Protect item config file integrity when running this plugin. Locks files when using a Windows server.
+      File-saving lock, if enabled, item files won't be able to edit if server is running.
 
     * show_loaded
 
