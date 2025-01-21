@@ -65,5 +65,6 @@
 * [Trigger](./Trigger)
 * [Condition](./Condition)
 * [Durability](./Durability)
+* [Components](./Components)
 
 </details>
