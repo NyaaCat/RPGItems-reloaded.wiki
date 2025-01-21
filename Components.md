@@ -2,7 +2,7 @@ In the item configuration file, there is a section called `components`, which re
 
 To know more about item components, see [here](https://minecraft.wiki/w/Data_component_format)
 
-##Example config
+## Example config
 
 ```yaml
 components:
