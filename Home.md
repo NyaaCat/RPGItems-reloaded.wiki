@@ -1,6 +1,6 @@
 Welcome to RPGItems Wiki.
 
-Current mainline version - 3.11 for 1.21.1 *alpha*
+Current mainline version - 3.20 for 1.21.4
 
 ## More versions
 
