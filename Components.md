@@ -1,5 +1,7 @@
 In the item configuration file, there is a section called `components`, which represents the vanilla item components. Its format is too complex to be edited via commands, so you need to edit it directly in the file.
 
+**Note**: To edit files when server is running, you should first set `fs_lock` to false in config.yml
+
 To know more about item components, see [here](https://minecraft.wiki/w/Data_component_format)
 
 ## Example Config(Also all supported components)
