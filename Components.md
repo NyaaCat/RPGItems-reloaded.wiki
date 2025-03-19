@@ -119,6 +119,7 @@ components:
 ```
 
 There are only a few sections in the above configuration file that need explanation:
+* `profile`: You can use both player name and Base64 code. Like `profile: "Steve"`, `profile: "ey....."`
 * `dyed_color`: Use rgb format string as color
 * `max_damage` and `max_stack_size`: Item can't both have `max_damage` and `max_stack_size`(>1) components, if you set `max_damage`, you can't add `max_stack_size` or it must be `1`, if you set `max_stack_size`, you can't add `max_damage`, regardless of its value.
 * `effect_1`,`layer_1`: These are section keys, you don't have to name them effect_x or layer_x, just what you want, as long as they are not duplicated.
