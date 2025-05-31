@@ -15,6 +15,25 @@ components:
     layer_2:
       color: yellow
       pattern: creeper
+  blocks_attacks:
+    block_delay_seconds: 0
+    block_sound: "entity.player.death"
+    bypassed_by: "#is_explosion"
+    damage_reductions:
+      reduction_1:
+        base: 1
+        factor: 1
+        horizontal_blocking_angle: 30
+        type:
+        - "#is_fall"
+        - "on_fire"
+    disable_cooldown_scale: 10
+    disabled_sound: "entity.player.death"
+    item_damage:
+      base: 10
+      factor: 10
+      threshold: 10
+  break_sound: "entity.player.death"
   consumable:
     animation: eat
     consume_seconds: 1.6
@@ -86,12 +105,13 @@ components:
     nutrition: 10
     saturation: 10
   glider: true
-  hide_addtional_tooltip: true
-  hide_tooltip: true
   intangible_projectile: true
   max_damage: 500
   max_stack_size: 1
+  potion_duration_scale: 10.5
   profile: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTRkODE2YTQ3NWIzZjMxM2I2MjBkNjViZjkzNTg5MzFiNDZhZjljOGY0ZTdjOWFlNjQ3MDg4ODBiZWE2YmUifX19"
+  provides_banner_patterns: "globe"
+  provides_trim_material: "gold"
   rarity: epic
   tool:
     damage_per_block: 5
@@ -108,6 +128,11 @@ components:
     - blocks: "minecraft:diamond_ore"
       speed: 3.0
       correct_for_drops: true
+  tooltip_display:
+    hide_tooltip: true
+    hidden_components:
+    - trim
+    - rarity
   tooltip_style: "example:example"
   trim:
     material: diamond
@@ -116,6 +141,9 @@ components:
     seconds: 5
     cooldown_group: "example:example"
   use_remainder: "rpgitem-id"
+  weapon:
+    disable_blocking_for_seconds: 10
+    item_damage_per_attack: 10
 ```
 
 There are only a few sections in the above configuration file that need explanation:
