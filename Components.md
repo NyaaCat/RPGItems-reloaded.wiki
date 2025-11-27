@@ -15,6 +15,7 @@ components:
     layer_2:
       color: yellow
       pattern: creeper
+  base_color: "white"
   blocks_attacks:
     block_delay_seconds: 0
     block_sound: "entity.player.death"
@@ -100,19 +101,79 @@ components:
     damage_on_hurt: true
     equip_sound: "entity.player.death"
     swappable: true
+    can_be_sheared: true
+    shearing_sound: minecraft:item.shears.snip
   food:
     can_always_eat: true
     nutrition: 10
     saturation: 10
   glider: true
+  instrument:
+    description: "<red>test"
+    sound_event:
+      sound_id: "entity.player.death"
+      range: 5
+    range: 4
+    use_duration: 0.01
+  jukebox_playable: minecraft:pigstep
+  kinetic_weapon:
+    delay_ticks: 0
+    forward_movement: 0.0
+    damage_multiplier: 1.0
+    sound: minecraft:item.spear.use
+    hit_sound: minecraft:item.spear.hit
+    contact_cooldown_ticks: 10
+  lodestone_tracker:
+    tracked: false
+    target:
+      dimension: world
+      pos:
+      - 0.0
+      - 0.0
+      - 0.0
   intangible_projectile: true
   max_damage: 500
   max_stack_size: 1
+  minimum_attack_charge: 1.0
+  ominous_bottle_amplifier: 1
+  piercing_weapon:
+    sound: minecraft:item.spear.use
+    hit_sound: minecraft:item.spear.hit
+    deals_knockback: true
+    dismounts: false
+  potion_contents:
+    custom_color: "255,255,255"
+    custom_name: harming
+    potion: awkward
+    custom_effects:
+    - id: instant_damage
+      amplifier: 1
+      duration: 100
+      ambient: false
+      show_particles: false
+      show_icon: false
+    - id: poison
+      amplifier: 1
+      duration: 100
+      ambient: false
+      show_particles: false
+      show_icon: false
   potion_duration_scale: 10.5
   profile: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTRkODE2YTQ3NWIzZjMxM2I2MjBkNjViZjkzNTg5MzFiNDZhZjljOGY0ZTdjOWFlNjQ3MDg4ODBiZWE2YmUifX19"
   provides_banner_patterns: "globe"
   provides_trim_material: "gold"
   rarity: epic
+  repairable:
+    items:
+    - "short_grass"
+    - "stone"
+  repair_cost: 1
+  stored_enchantments:
+    sharpness: 5
+    smite: 5
+  swing_animation:
+    type: none
+    duration: 6
   tool:
     damage_per_block: 5
     default_mining_speed: 5
@@ -140,6 +201,10 @@ components:
   use_cooldown:
     seconds: 5
     cooldown_group: "example:example"
+  use_effects:
+    can_sprint: false
+    interact_vibrations: true
+    speed_multiplier: 0.2
   use_remainder: "rpgitem-id"
   weapon:
     disable_blocking_for_seconds: 10
