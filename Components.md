@@ -8,12 +8,11 @@ To know more about item components, see [here](https://minecraft.wiki/w/Data_com
 
 ```yaml
 components:
+  axolotl_variant: blue
   banner_patterns:
-    layer_1:
-      color: black
+    - color: black
       pattern: base
-    layer_2:
-      color: yellow
+    - color: yellow
       pattern: creeper
   base_color: "white"
   blocks_attacks:
@@ -21,74 +20,89 @@ components:
     block_sound: "entity.player.death"
     bypassed_by: "#is_explosion"
     damage_reductions:
-      reduction_1:
-        base: 1
+      - base: 1
         factor: 1
         horizontal_blocking_angle: 30
+        type: "#is_fall"
+      - base: 0.5
+        factor: 1
+        horizontal_blocking_angle: 90
         type:
-        - "#is_fall"
         - "on_fire"
+        - "in_fire"
     disable_cooldown_scale: 10
-    disabled_sound: "entity.player.death"
+    disable_sound: "entity.player.death"
     item_damage:
       base: 10
       factor: 10
       threshold: 10
   break_sound: "entity.player.death"
+  bundle_contents:
+    - "rpgitem-id-1"
   consumable:
     animation: eat
     consume_seconds: 1.6
     has_consume_particles: true
     on_consume_effects:
-      effect_1:
-        type: "apply_effects"
+      - type: "apply_effects"
+        probability: 0.8
         effects:
-          effect_1:
-            id: "speed"
+          - id: "speed"
             amplifier: 1
             duration: 100
-            probability: 0.8
-          effect_2:
-            id: "strength"
+      - type: "apply_effects"
+        probability: 1
+        effects:
+          - id: "strength"
             amplifier: 10
             duration: 100
-            probability: 1
-      effect_2:
-        type: "clear_all_effects"
+      - type: "clear_all_effects"
   can_place_on:
     - grass_block
     - stone
   can_break:
     - stone
+  cat_collar: red
+  cat_sound_variant: classic
+  cat_variant: tabby
+  charged_projectiles:
+    - "rpgitem-id-1"
+    - "rpgitem-id-2"
+  chicken_sound_variant: classic
+  chicken_variant: temperate
+  container:
+    - "rpgitem-id-1"
+  container_loot:
+    loot_table: "minecraft:chests/simple_dungeon"
+    seed: 0
+  cow_sound_variant: classic
+  cow_variant: temperate
   damage_resistance: "in_fire"
+  damage_type: "in_fire"
   death_protection:
     death_effects:
-      effect_1:
-        type: "apply_effects"
+      - type: "apply_effects"
+        probability: 0.7
         effects:
-          speed_boost:
-            id: "speed"
+          - id: "speed"
             amplifier: 1
             duration: 300
-            probability: 0.7
-          regeneration_boost:
-            id: "regeneration"
+      - type: "apply_effects"
+        probability: 0.5
+        effects:
+          - id: "regeneration"
             amplifier: 2
             duration: 400
-            probability: 0.5
-      effect_2:
-        type: "clear_all_effects"
-      effect_3:
-        type: "play_sound"
+      - type: "clear_all_effects"
+      - type: "play_sound"
         sound: "entity.player.burp"
-      effect_4:
-        type: "remove_effects"
+      - type: "remove_effects"
         effects:
           - "speed"
           - "strength"
-      effect_5:
-        type: "teleport_randomly"
+      - type: "teleport_randomly"
         diameter: 20.0
+  dye: white
   dyed_color: "255,255,255"
   enchantable: 5
   enchantment_glint_override: true
@@ -103,11 +117,28 @@ components:
     swappable: true
     can_be_sheared: true
     shearing_sound: minecraft:item.shears.snip
+  firework_explosion:
+    type: star
+    colors:
+    - "255,0,0"
+    fade_colors:
+    - "0,0,255"
+    trail: true
+    flicker: false
+  fireworks:
+    flight_duration: 2
+    explosions:
+    - type: star
+      colors:
+      - "255,0,0"
   food:
     can_always_eat: true
     nutrition: 10
     saturation: 10
+  fox_variant: red
+  frog_variant: temperate
   glider: true
+  horse_variant: white
   instrument:
     description: "<red>test"
     sound_event:
@@ -123,6 +154,7 @@ components:
     sound: minecraft:item.spear.use
     hit_sound: minecraft:item.spear.hit
     contact_cooldown_ticks: 10
+  llama_variant: creamy
   lodestone_tracker:
     tracked: false
     target:
@@ -132,15 +164,34 @@ components:
       - 0.0
       - 0.0
   intangible_projectile: true
+  map_color: "255,0,0"
+  map_decorations:
+    home:
+      type: target_point
+      x: 12.5
+      z: -4.0
+      rotation: 45
+  map_id: 0
   max_damage: 500
   max_stack_size: 1
   minimum_attack_charge: 1.0
+  mooshroom_variant: red
+  note_block_sound: "minecraft:block.note_block.harp"
   ominous_bottle_amplifier: 1
+  painting_variant: kebab
+  parrot_variant: red
   piercing_weapon:
     sound: minecraft:item.spear.use
     hit_sound: minecraft:item.spear.hit
     deals_knockback: true
     dismounts: false
+  pig_sound_variant: classic
+  pig_variant: temperate
+  pot_decorations:
+    back: brick
+    left: skeleton_skull
+    right: creeper_head
+    front: brick
   potion_contents:
     custom_color: "255,255,255"
     custom_name: harming
@@ -162,15 +213,25 @@ components:
   profile: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTRkODE2YTQ3NWIzZjMxM2I2MjBkNjViZjkzNTg5MzFiNDZhZjljOGY0ZTdjOWFlNjQ3MDg4ODBiZWE2YmUifX19"
   provides_banner_patterns: "globe"
   provides_trim_material: "gold"
+  rabbit_variant: brown
   rarity: epic
+  recipes:
+    - "minecraft:diamond_sword"
   repairable:
     items:
     - "short_grass"
     - "stone"
   repair_cost: 1
+  salmon_size: medium
+  sheep_color: white
+  shulker_color: purple
   stored_enchantments:
     sharpness: 5
     smite: 5
+  sulfur_cube_content: "rpgitem-id"
+  suspicious_stew_effects:
+    - id: speed
+      duration: 200
   swing_animation:
     type: none
     duration: 6
@@ -198,6 +259,9 @@ components:
   trim:
     material: diamond
     pattern: bolt
+  tropical_fish_base_color: white
+  tropical_fish_pattern: kob
+  tropical_fish_pattern_color: white
   use_cooldown:
     seconds: 5
     cooldown_group: "example:example"
@@ -206,16 +270,39 @@ components:
     interact_vibrations: true
     speed_multiplier: 0.2
   use_remainder: "rpgitem-id"
+  villager_variant: plains
   weapon:
     disable_blocking_for_seconds: 10
     item_damage_per_attack: 10
+  wolf_collar: red
+  wolf_sound_variant: classic
+  wolf_variant: pale
+  writable_book_content:
+    - "page 1"
+    - "page 2"
+  written_book_content:
+    title: "<gold>My Book"
+    author: "Steve"
+    generation: 0
+    pages:
+    - "<red>Page one"
+  zombie_nautilus_variant: temperate
 ```
 
 There are only a few sections in the above configuration file that need explanation:
 * `profile`: You can use both player name and Base64 code. Like `profile: "Steve"`, `profile: "ey....."`
 * `dyed_color`: Use rgb format string as color
+* `damage_type`: Fill in the damage type ID (the `minecraft:` prefix can be omitted), e.g. `in_fire`, `explosion`, `lava`, etc.
 * `max_damage` and `max_stack_size`: Item can't both have `max_damage` and `max_stack_size`(>1) components, if you set `max_damage`, you can't add `max_stack_size` or it must be `1`, if you set `max_stack_size`, you can't add `max_damage`, regardless of its value.
-* `effect_1`,`layer_1`: These are section keys, you don't have to name them effect_x or layer_x, just what you want, as long as they are not duplicated.
+* `banner_patterns`, `blocks_attacks.damage_reductions`, `consumable.on_consume_effects`, `death_protection.death_effects`: these four are all **lists**, and take effect in the order they are written.
+* `apply_effects` inside `on_consume_effects` / `death_effects`: the `probability` on a single `apply_effects` entry is one shared probability for that whole group of `effects`, not a per-effect probability. If you want different effects to trigger at different probabilities, split them into multiple `apply_effects` entries (see how `speed` and `strength` are written separately in the example above).
+* Fields in `blocks_attacks` and `damage_resistance` that hold a **set** of damage types (`bypassed_by`, `damage_reductions[].type`, `damage_resistance`): you can put a single ID, a `#tag` (e.g. `#is_fall`), or a plain list of IDs; but **tags and plain IDs cannot be mixed**, same as vanilla. `damage_type` is not in this group — it's a single specific damage type, so it only accepts one plain ID, not a `#tag`.
+* Various `*_variant`, `*_sound_variant`, `*_color`, `*_collar`, plus `dye` and `painting_variant`: fill in the ID of the corresponding type, case-insensitive.
+  Some of them are plain fixed enums (`dye`, `fox_variant`, `salmon_size`, `parrot_variant`, `tropical_fish_pattern`, `tropical_fish_base_color`, `tropical_fish_pattern_color`, `mooshroom_variant`, `rabbit_variant`, `horse_variant`, `llama_variant`, `axolotl_variant`, `wolf_collar`, `cat_collar`, `sheep_color`, `shulker_color`) — just use the Bukkit enum name;
+  the rest (`villager_variant`, `wolf_variant`, `wolf_sound_variant`, `pig_variant`, `pig_sound_variant`, `cow_variant`, `cow_sound_variant`, `chicken_variant`, `chicken_sound_variant`, `frog_variant`, `painting_variant`, `zombie_nautilus_variant`, `cat_variant`, `cat_sound_variant`) are data-pack-extensible registry IDs (the `minecraft:` prefix can be omitted).
+* `charged_projectiles` (ammo loaded into a Crossbow), `bundle_contents` (contents of a Bundle), `container` (contents of a container-type item, e.g. Shulker Box/Chest), `sulfur_cube_content`: same as `use_remainder`, these take an **rpgitem id**, not raw item data; the server will look up the corresponding RPGItem and build the actual item. The first three are lists, `sulfur_cube_content` only holds a single item.
+* `pages` in `written_book_content` support MiniMessage rich text; pages in `writable_book_content` (Book and Quill) only support plain text (same as vanilla — an unsigned book doesn't support rich text).
+* The sub-key under `map_decorations` (`home` in the example) is a custom id for that decoration point, you can name it whatever you want.
 * Unset components:
 
   Some components are on item by default, like equippable on chestplate, if you want to unset it(make it not equippable), set the section like this:
