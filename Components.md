@@ -8,7 +8,7 @@ To know more about item components, see [here](https://minecraft.wiki/w/Data_com
 
 ```yaml
 components:
-  axolotl_variant: blue
+  axolotl/variant: blue
   banner_patterns:
     - color: black
       pattern: base
@@ -62,21 +62,21 @@ components:
     - stone
   can_break:
     - stone
-  cat_collar: red
-  cat_sound_variant: classic
-  cat_variant: tabby
+  cat/collar: red
+  cat/sound_variant: classic
+  cat/variant: tabby
   charged_projectiles:
     - "rpgitem-id-1"
     - "rpgitem-id-2"
-  chicken_sound_variant: classic
-  chicken_variant: temperate
+  chicken/sound_variant: classic
+  chicken/variant: temperate
   container:
     - "rpgitem-id-1"
   container_loot:
     loot_table: "minecraft:chests/simple_dungeon"
     seed: 0
-  cow_sound_variant: classic
-  cow_variant: temperate
+  cow/sound_variant: classic
+  cow/variant: temperate
   damage_resistance: "in_fire"
   damage_type: "in_fire"
   death_protection:
@@ -108,7 +108,7 @@ components:
   enchantment_glint_override: true
   equippable:
     slot: chest
-    allowed_entites:
+    allowed_entities:
     - player
     asset_id: "grass_block"
     camera_overlay: "example:example"
@@ -135,10 +135,10 @@ components:
     can_always_eat: true
     nutrition: 10
     saturation: 10
-  fox_variant: red
-  frog_variant: temperate
+  fox/variant: red
+  frog/variant: temperate
   glider: true
-  horse_variant: white
+  horse/variant: white
   instrument:
     description: "<red>test"
     sound_event:
@@ -154,7 +154,7 @@ components:
     sound: minecraft:item.spear.use
     hit_sound: minecraft:item.spear.hit
     contact_cooldown_ticks: 10
-  llama_variant: creamy
+  llama/variant: creamy
   lodestone_tracker:
     tracked: false
     target:
@@ -175,18 +175,18 @@ components:
   max_damage: 500
   max_stack_size: 1
   minimum_attack_charge: 1.0
-  mooshroom_variant: red
+  mooshroom/variant: red
   note_block_sound: "minecraft:block.note_block.harp"
   ominous_bottle_amplifier: 1
-  painting_variant: kebab
-  parrot_variant: red
+  painting/variant: kebab
+  parrot/variant: red
   piercing_weapon:
     sound: minecraft:item.spear.use
     hit_sound: minecraft:item.spear.hit
     deals_knockback: true
     dismounts: false
-  pig_sound_variant: classic
-  pig_variant: temperate
+  pig/sound_variant: classic
+  pig/variant: temperate
   pot_decorations:
     back: brick
     left: skeleton_skull
@@ -213,7 +213,7 @@ components:
   profile: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTRkODE2YTQ3NWIzZjMxM2I2MjBkNjViZjkzNTg5MzFiNDZhZjljOGY0ZTdjOWFlNjQ3MDg4ODBiZWE2YmUifX19"
   provides_banner_patterns: "globe"
   provides_trim_material: "gold"
-  rabbit_variant: brown
+  rabbit/variant: brown
   rarity: epic
   recipes:
     - "minecraft:diamond_sword"
@@ -222,9 +222,9 @@ components:
     - "short_grass"
     - "stone"
   repair_cost: 1
-  salmon_size: medium
-  sheep_color: white
-  shulker_color: purple
+  salmon/size: medium
+  sheep/color: white
+  shulker/color: purple
   stored_enchantments:
     sharpness: 5
     smite: 5
@@ -259,9 +259,9 @@ components:
   trim:
     material: diamond
     pattern: bolt
-  tropical_fish_base_color: white
-  tropical_fish_pattern: kob
-  tropical_fish_pattern_color: white
+  tropical_fish/base_color: white
+  tropical_fish/pattern: kob
+  tropical_fish/pattern_color: white
   use_cooldown:
     seconds: 5
     cooldown_group: "example:example"
@@ -270,13 +270,13 @@ components:
     interact_vibrations: true
     speed_multiplier: 0.2
   use_remainder: "rpgitem-id"
-  villager_variant: plains
+  villager/variant: plains
   weapon:
     disable_blocking_for_seconds: 10
     item_damage_per_attack: 10
-  wolf_collar: red
-  wolf_sound_variant: classic
-  wolf_variant: pale
+  wolf/collar: red
+  wolf/sound_variant: classic
+  wolf/variant: pale
   writable_book_content:
     - "page 1"
     - "page 2"
@@ -286,7 +286,7 @@ components:
     generation: 0
     pages:
     - "<red>Page one"
-  zombie_nautilus_variant: temperate
+  zombie_nautilus/variant: temperate
 ```
 
 There are only a few sections in the above configuration file that need explanation:
@@ -297,9 +297,9 @@ There are only a few sections in the above configuration file that need explanat
 * `banner_patterns`, `blocks_attacks.damage_reductions`, `consumable.on_consume_effects`, `death_protection.death_effects`: these four are all **lists**, and take effect in the order they are written.
 * `apply_effects` inside `on_consume_effects` / `death_effects`: the `probability` on a single `apply_effects` entry is one shared probability for that whole group of `effects`, not a per-effect probability. If you want different effects to trigger at different probabilities, split them into multiple `apply_effects` entries (see how `speed` and `strength` are written separately in the example above).
 * Fields in `blocks_attacks` and `damage_resistance` that hold a **set** of damage types (`bypassed_by`, `damage_reductions[].type`, `damage_resistance`): you can put a single ID, a `#tag` (e.g. `#is_fall`), or a plain list of IDs; but **tags and plain IDs cannot be mixed**, same as vanilla. `damage_type` is not in this group — it's a single specific damage type, so it only accepts one plain ID, not a `#tag`.
-* Various `*_variant`, `*_sound_variant`, `*_color`, `*_collar`, plus `dye` and `painting_variant`: fill in the ID of the corresponding type, case-insensitive.
-  Some of them are plain fixed enums (`dye`, `fox_variant`, `salmon_size`, `parrot_variant`, `tropical_fish_pattern`, `tropical_fish_base_color`, `tropical_fish_pattern_color`, `mooshroom_variant`, `rabbit_variant`, `horse_variant`, `llama_variant`, `axolotl_variant`, `wolf_collar`, `cat_collar`, `sheep_color`, `shulker_color`) — just use the Bukkit enum name;
-  the rest (`villager_variant`, `wolf_variant`, `wolf_sound_variant`, `pig_variant`, `pig_sound_variant`, `cow_variant`, `cow_sound_variant`, `chicken_variant`, `chicken_sound_variant`, `frog_variant`, `painting_variant`, `zombie_nautilus_variant`, `cat_variant`, `cat_sound_variant`) are data-pack-extensible registry IDs (the `minecraft:` prefix can be omitted).
+* Various `*/variant`, `*/sound_variant`, `*/color`, `*/collar`, plus `dye` and `painting/variant`: fill in the ID of the corresponding type, case-insensitive.
+  Some of them are plain fixed enums (`dye`, `fox/variant`, `salmon/size`, `parrot/variant`, `tropical_fish/pattern`, `tropical_fish/base_color`, `tropical_fish/pattern_color`, `mooshroom/variant`, `rabbit/variant`, `horse/variant`, `llama/variant`, `axolotl/variant`, `wolf/collar`, `cat/collar`, `sheep/color`, `shulker/color`) — just use the Bukkit enum name;
+  the rest (`villager/variant`, `wolf/variant`, `wolf/sound_variant`, `pig/variant`, `pig/sound_variant`, `cow/variant`, `cow/sound_variant`, `chicken/variant`, `chicken/sound_variant`, `frog/variant`, `painting/variant`, `zombie_nautilus/variant`, `cat/variant`, `cat/sound_variant`) are data-pack-extensible registry IDs (the `minecraft:` prefix can be omitted).
 * `charged_projectiles` (ammo loaded into a Crossbow), `bundle_contents` (contents of a Bundle), `container` (contents of a container-type item, e.g. Shulker Box/Chest), `sulfur_cube_content`: same as `use_remainder`, these take an **rpgitem id**, not raw item data; the server will look up the corresponding RPGItem and build the actual item. The first three are lists, `sulfur_cube_content` only holds a single item.
 * `pages` in `written_book_content` support MiniMessage rich text; pages in `writable_book_content` (Book and Quill) only support plain text (same as vanilla — an unsigned book doesn't support rich text).
 * The sub-key under `map_decorations` (`home` in the example) is a custom id for that decoration point, you can name it whatever you want.
